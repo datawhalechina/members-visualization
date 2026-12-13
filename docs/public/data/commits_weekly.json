@@ -1,46 +1,53 @@
 {
-  "update_time": "2026-12-12T11:49:10.649033",
+  "update_time": "2026-12-13T09:38:12.296259",
   "days_range": 7,
-  "total_commits": 333,
+  "total_commits": 320,
   "total_repos": 26,
   "user_commits": {
     "jjyaoao": {
-      "total_commits": 44,
+      "total_commits": 21,
       "repos": [
         "hello-agents",
         "how-agentic"
       ],
       "repo_commits": {
-        "how-agentic": 42,
+        "how-agentic": 19,
         "hello-agents": 2
       },
       "repo_count": 2,
       "daily_commits": {
+        "2026-12-13": 1,
         "2026-12-10": 1,
         "2026-12-09": 6,
         "2026-12-08": 5,
         "2026-12-07": 5,
-        "2026-12-06": 7,
-        "2026-12-05": 20
+        "2026-12-06": 3
       },
       "beijing_hourly_distribution": {
-        "20": 4,
+        "14": 4,
+        "20": 1,
         "19": 2,
         "17": 3,
         "15": 3,
-        "14": 3,
-        "23": 5,
-        "12": 5,
-        "11": 2,
+        "23": 2,
+        "12": 2,
+        "11": 1,
         "13": 1,
-        "0": 4,
-        "22": 9,
-        "21": 2,
+        "0": 1,
         "18": 1
       },
-      "night_owl_commits": 18,
-      "night_owl_percentage": 40.9,
+      "night_owl_commits": 3,
+      "night_owl_percentage": 14.3,
       "commit_messages": [
+        {
+          "message": "docs: add WeChat reader group 4 QR code",
+          "repo": "how-agentic",
+          "date": "2026-12-13",
+          "time": "2026-12-13T14:59:08+00:00",
+          "beijing_hour": 14,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/how-agentic/commit/aeb27571468fdc4826918eb8c91197feab0ddd7a"
+        },
         {
           "message": "docs: add Datawhale PDF download link",
           "repo": "how-agentic",
@@ -121,25 +128,16 @@
           "beijing_hour": 23,
           "is_night_owl": true,
           "url": "https://github.com/datawhalechina/how-agentic/commit/c48d4fbf123c69338d825f7c8c9a254db1542ef8"
-        },
-        {
-          "message": "Update reader group 3 QR code",
-          "repo": "how-agentic",
-          "date": "2026-12-08",
-          "time": "2026-12-08T17:50:23+00:00",
-          "beijing_hour": 17,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/how-agentic/commit/2e7ad3f71eead145fff0537ed812f6ae79a02d39"
         }
       ],
       "active_days": 6,
-      "avg_commits_per_day": 7.333333333333333
+      "avg_commits_per_day": 3.5
     },
     "GYHHAHA": {
       "total_commits": 4,
       "repos": [
-        "pumpkin-book",
-        "how-agentic"
+        "how-agentic",
+        "pumpkin-book"
       ],
       "repo_commits": {
         "how-agentic": 1,
@@ -231,30 +229,26 @@
       "avg_commits_per_day": 1.0
     },
     "amdjiahangpan": {
-      "total_commits": 7,
+      "total_commits": 3,
       "repos": [
-        "hello-mlsys",
         "how-agentic",
         "hello-rocm"
       ],
       "repo_commits": {
         "how-agentic": 1,
-        "hello-mlsys": 2,
-        "hello-rocm": 4
+        "hello-rocm": 2
       },
-      "repo_count": 3,
+      "repo_count": 2,
       "daily_commits": {
         "2026-12-07": 1,
-        "2026-12-05": 4,
         "2026-12-08": 2
       },
       "beijing_hourly_distribution": {
-        "23": 3,
-        "21": 2,
+        "23": 1,
         "14": 2
       },
-      "night_owl_commits": 3,
-      "night_owl_percentage": 42.9,
+      "night_owl_commits": 1,
+      "night_owl_percentage": 33.3,
       "commit_messages": [
         {
           "message": "docs(amd): added Radeon Cloud guide and non-invasive ROCm adapters",
@@ -264,24 +258,6 @@
           "beijing_hour": 23,
           "is_night_owl": true,
           "url": "https://github.com/datawhalechina/how-agentic/commit/5543f685cbb9658d20f3d614011f42745b73f3fb"
-        },
-        {
-          "message": "Merge pull request #10 from youyoulyz/e12-ascend-910c-elective",
-          "repo": "hello-mlsys",
-          "date": "2026-12-05",
-          "time": "2026-12-05T21:19:23+00:00",
-          "beijing_hour": 21,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/hello-mlsys/commit/67b5852eca7333f980b75395fc89efb8392d915b"
-        },
-        {
-          "message": "Merge pull request #11 from youyoulyz/ch2-amd-energy-meter",
-          "repo": "hello-mlsys",
-          "date": "2026-12-05",
-          "time": "2026-12-05T21:19:06+00:00",
-          "beijing_hour": 21,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/hello-mlsys/commit/4fb066a606656c2a1f3f306e4bb1fe7e7bf3aa52"
         },
         {
           "message": "Merge pull request #74 from amdjiahangpan/master",
@@ -300,28 +276,10 @@
           "beijing_hour": 14,
           "is_night_owl": false,
           "url": "https://github.com/datawhalechina/hello-rocm/commit/58008d77516235fa4422e9a959a56288840bacf1"
-        },
-        {
-          "message": "Merge pull request #73 from amdjiahangpan/master",
-          "repo": "hello-rocm",
-          "date": "2026-12-05",
-          "time": "2026-12-05T23:45:39+00:00",
-          "beijing_hour": 23,
-          "is_night_owl": true,
-          "url": "https://github.com/datawhalechina/hello-rocm/commit/b4c1b186a881763b187c534db537dd5cb4235185"
-        },
-        {
-          "message": "docs(cloud): 模块化重构新版 AMD Radeon Cloud 使用指南",
-          "repo": "hello-rocm",
-          "date": "2026-12-05",
-          "time": "2026-12-05T23:40:58+00:00",
-          "beijing_hour": 23,
-          "is_night_owl": true,
-          "url": "https://github.com/datawhalechina/hello-rocm/commit/e17f6dc97406331cce631fe97e6fa3fad0fb755f"
         }
       ],
-      "active_days": 3,
-      "avg_commits_per_day": 2.3333333333333335
+      "active_days": 2,
+      "avg_commits_per_day": 1.5
     },
     "johnjim0816": {
       "total_commits": 2,
@@ -364,154 +322,6 @@
       "active_days": 1,
       "avg_commits_per_day": 2.0
     },
-    "Ccyest": {
-      "total_commits": 14,
-      "repos": [
-        "zero-to-sglang"
-      ],
-      "repo_commits": {
-        "zero-to-sglang": 14
-      },
-      "repo_count": 1,
-      "daily_commits": {
-        "2026-12-12": 2,
-        "2026-12-10": 2,
-        "2026-12-07": 10
-      },
-      "beijing_hourly_distribution": {
-        "17": 2,
-        "15": 4,
-        "16": 6,
-        "14": 2
-      },
-      "night_owl_commits": 0,
-      "night_owl_percentage": 0.0,
-      "commit_messages": [
-        {
-          "message": "Merge pull request #145 from datawhalechina/hackathon-adp-link",
-          "repo": "zero-to-sglang",
-          "date": "2026-12-12",
-          "time": "2026-12-12T17:13:08+00:00",
-          "beijing_hour": 17,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/zero-to-sglang/commit/8beab56503d7b0b01b12bf43e2fbd8120dafd959"
-        },
-        {
-          "message": "hackathon: add the event ADP link, defer compute claim steps to email",
-          "repo": "zero-to-sglang",
-          "date": "2026-12-12",
-          "time": "2026-12-12T17:12:04+00:00",
-          "beijing_hour": 17,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/zero-to-sglang/commit/f1b21055db8266bf90994cc9d5ed571a690332ce"
-        },
-        {
-          "message": "Merge pull request #143 from datawhalechina/hackathon-register-link",
-          "repo": "zero-to-sglang",
-          "date": "2026-12-10",
-          "time": "2026-12-10T15:54:19+00:00",
-          "beijing_hour": 15,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/zero-to-sglang/commit/4b204d477acf4ea34dfdadb49dff2e1c5a9abd89"
-        },
-        {
-          "message": "hackathon: link the ModelScope registration page",
-          "repo": "zero-to-sglang",
-          "date": "2026-12-10",
-          "time": "2026-12-10T15:53:25+00:00",
-          "beijing_hour": 15,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/zero-to-sglang/commit/ee0d597c0b25296896eaca57b5bbafe5f0123a3a"
-        },
-        {
-          "message": "Merge pull request #140 from datawhalechina/hackathon-datawhale-blue-logo",
-          "repo": "zero-to-sglang",
-          "date": "2026-12-07",
-          "time": "2026-12-07T16:54:50+00:00",
-          "beijing_hour": 16,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/zero-to-sglang/commit/deaa48bc6d8b3efe31e6038d1e313ee4b8f7ba45"
-        },
-        {
-          "message": "hackathon: use the blue Datawhale logo on dark backgrounds",
-          "repo": "zero-to-sglang",
-          "date": "2026-12-07",
-          "time": "2026-12-07T16:53:43+00:00",
-          "beijing_hour": 16,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/zero-to-sglang/commit/9c5de1bad25c94c955520876b628bfb98f70bfd2"
-        },
-        {
-          "message": "Merge pull request #139 from datawhalechina/hackathon-opt-award-gpu-fx",
-          "repo": "zero-to-sglang",
-          "date": "2026-12-07",
-          "time": "2026-12-07T16:22:29+00:00",
-          "beijing_hour": 16,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/zero-to-sglang/commit/5d6b6d866a28f98ca77e167aae38ff2656d3ab23"
-        },
-        {
-          "message": "hackathon: add the graphics card animation to the optimization award card, drop its tag",
-          "repo": "zero-to-sglang",
-          "date": "2026-12-07",
-          "time": "2026-12-07T16:21:24+00:00",
-          "beijing_hour": 16,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/zero-to-sglang/commit/921ded7c0a4d3c57c8709dc3047b5cd9da11ebfa"
-        },
-        {
-          "message": "Merge pull request #138 from datawhalechina/hackathon-opt-award-gpu",
-          "repo": "zero-to-sglang",
-          "date": "2026-12-07",
-          "time": "2026-12-07T16:16:51+00:00",
-          "beijing_hour": 16,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/zero-to-sglang/commit/94d64e18e30565dbd4e50dbbcb7fafa3f495b839"
-        },
-        {
-          "message": "hackathon: best inference optimization award now includes the RX 9070 XT card",
-          "repo": "zero-to-sglang",
-          "date": "2026-12-07",
-          "time": "2026-12-07T16:15:40+00:00",
-          "beijing_hour": 16,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/zero-to-sglang/commit/4e1fe4a49564d8f5ef93901b88ded0e60bdd0a72"
-        }
-      ],
-      "active_days": 3,
-      "avg_commits_per_day": 4.666666666666667
-    },
-    "BraveBeter": {
-      "total_commits": 1,
-      "repos": [
-        "zero-to-sglang"
-      ],
-      "repo_commits": {
-        "zero-to-sglang": 1
-      },
-      "repo_count": 1,
-      "daily_commits": {
-        "2026-12-08": 1
-      },
-      "beijing_hourly_distribution": {
-        "18": 1
-      },
-      "night_owl_commits": 0,
-      "night_owl_percentage": 0.0,
-      "commit_messages": [
-        {
-          "message": "docs(ch8): fix evicted -> evictable description for available_size (#142)",
-          "repo": "zero-to-sglang",
-          "date": "2026-12-08",
-          "time": "2026-12-08T18:40:26+00:00",
-          "beijing_hour": 18,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/zero-to-sglang/commit/3923df6085c58238143317d34b39b2c2ee48639d"
-        }
-      ],
-      "active_days": 1,
-      "avg_commits_per_day": 1.0
-    },
     "Suibian-YY-pro": {
       "total_commits": 1,
       "repos": [
@@ -538,117 +348,6 @@
           "beijing_hour": 10,
           "is_night_owl": false,
           "url": "https://github.com/datawhalechina/every-embodied/commit/fed1c8b77deae4015ba0c10a67f4cb579112650d"
-        }
-      ],
-      "active_days": 1,
-      "avg_commits_per_day": 1.0
-    },
-    "xuhu0115": {
-      "total_commits": 2,
-      "repos": [
-        "diy-llm"
-      ],
-      "repo_commits": {
-        "diy-llm": 2
-      },
-      "repo_count": 1,
-      "daily_commits": {
-        "2026-12-10": 2
-      },
-      "beijing_hourly_distribution": {
-        "19": 2
-      },
-      "night_owl_commits": 0,
-      "night_owl_percentage": 0.0,
-      "commit_messages": [
-        {
-          "message": "docs: 新增第1章 SwanLab 使用介绍并更新导航与目录",
-          "repo": "diy-llm",
-          "date": "2026-12-10",
-          "time": "2026-12-10T19:56:11+00:00",
-          "beijing_hour": 19,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/diy-llm/commit/4d8d4a0a3f26871b90d6806560dfbd8fe19e1c45"
-        },
-        {
-          "message": "docs: 添加配套视频链接（B站、小红书）",
-          "repo": "diy-llm",
-          "date": "2026-12-10",
-          "time": "2026-12-10T19:50:48+00:00",
-          "beijing_hour": 19,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/diy-llm/commit/44699727e16a9e2be171d588fcf5b14b8fd2fde0"
-        }
-      ],
-      "active_days": 1,
-      "avg_commits_per_day": 2.0
-    },
-    "curiousx": {
-      "total_commits": 2,
-      "repos": [
-        "easy-rl"
-      ],
-      "repo_commits": {
-        "easy-rl": 2
-      },
-      "repo_count": 1,
-      "daily_commits": {
-        "2026-12-07": 2
-      },
-      "beijing_hourly_distribution": {
-        "21": 2
-      },
-      "night_owl_commits": 0,
-      "night_owl_percentage": 0.0,
-      "commit_messages": [
-        {
-          "message": "补充纸质版第 13 页确定性策略定义勘误",
-          "repo": "easy-rl",
-          "date": "2026-12-07",
-          "time": "2026-12-07T21:53:16+00:00",
-          "beijing_hour": 21,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/easy-rl/commit/e40ddcf777d46a37b67f7cd0dec26c9b5f3d4494"
-        },
-        {
-          "message": "修正第 1 章确定性策略的定义",
-          "repo": "easy-rl",
-          "date": "2026-12-07",
-          "time": "2026-12-07T21:49:53+00:00",
-          "beijing_hour": 21,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/easy-rl/commit/871d43319e6289ab44205e2ae995e476c1a96db8"
-        }
-      ],
-      "active_days": 1,
-      "avg_commits_per_day": 2.0
-    },
-    "zouyuheng1": {
-      "total_commits": 1,
-      "repos": [
-        "llm-cookbook"
-      ],
-      "repo_commits": {
-        "llm-cookbook": 1
-      },
-      "repo_count": 1,
-      "daily_commits": {
-        "2026-12-07": 1
-      },
-      "beijing_hourly_distribution": {
-        "13": 1
-      },
-      "night_owl_commits": 0,
-      "night_owl_percentage": 0.0,
-      "commit_messages": [
-        {
-          "message": "fix: 清理 ReAct 风险输出并改用技术问答示例",
-          "repo": "llm-cookbook",
-          "date": "2026-12-07",
-          "time": "2026-12-07T13:10:05+00:00",
-          "beijing_hour": 13,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/llm-cookbook/commit/3c336be6dead390ce6f9472517663875cc4645d0"
         }
       ],
       "active_days": 1,
@@ -716,645 +415,136 @@
       "active_days": 1,
       "avg_commits_per_day": 1.0
     },
-    "bokang-ugent": {
-      "total_commits": 26,
-      "repos": [
-        "agentic-robotics",
-        "fun-rec"
-      ],
-      "repo_commits": {
-        "fun-rec": 1,
-        "agentic-robotics": 25
-      },
-      "repo_count": 2,
-      "daily_commits": {
-        "2026-12-09": 6,
-        "2026-12-12": 3,
-        "2026-12-11": 1,
-        "2026-12-10": 11,
-        "2026-12-06": 5
-      },
-      "beijing_hourly_distribution": {
-        "20": 1,
-        "17": 2,
-        "16": 2,
-        "5": 1,
-        "6": 5,
-        "0": 1,
-        "22": 3,
-        "21": 1,
-        "14": 1,
-        "7": 1,
-        "4": 3,
-        "3": 3,
-        "2": 1,
-        "1": 1
-      },
-      "night_owl_commits": 13,
-      "night_owl_percentage": 50.0,
-      "commit_messages": [
-        {
-          "message": "Deploy: Add SVG author metadata and citation info",
-          "repo": "fun-rec",
-          "date": "2026-12-09",
-          "time": "2026-12-09T20:00:31+00:00",
-          "beijing_hour": 20,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/fun-rec/commit/2b3f23a0c9a3fa4c39927982e8d51e201107d565"
-        },
-        {
-          "message": "docs(readme): correct laptop perspective in banner",
-          "repo": "agentic-robotics",
-          "date": "2026-12-12",
-          "time": "2026-12-12T17:18:58+00:00",
-          "beijing_hour": 17,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/agentic-robotics/commit/704a2c55a7ac1a624e5507c14f54edaf1a7e0b4d"
-        },
-        {
-          "message": "docs(team-learning): update AMD setup guide and ignore local keys",
-          "repo": "agentic-robotics",
-          "date": "2026-12-12",
-          "time": "2026-12-12T17:18:58+00:00",
-          "beijing_hour": 17,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/agentic-robotics/commit/32ef8e02eb00af71d0bbb1ce216d3678ac0cf449"
-        },
-        {
-          "message": "docs(readme): clarify project and team learning guides",
-          "repo": "agentic-robotics",
-          "date": "2026-12-12",
-          "time": "2026-12-12T16:45:05+00:00",
-          "beijing_hour": 16,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/agentic-robotics/commit/467d50671a83ab4a7bf60857d09a69e71a7fc8d6"
-        },
-        {
-          "message": "docs(team-learning): add AMD Token Factory LLM guide",
-          "repo": "agentic-robotics",
-          "date": "2026-12-11",
-          "time": "2026-12-12T05:16:52+00:00",
-          "beijing_hour": 5,
-          "is_night_owl": true,
-          "url": "https://github.com/datawhalechina/agentic-robotics/commit/970bfcf82917c85e389aa25b7ef7c1a081208546"
-        },
-        {
-          "message": "docs(readme): refine team learning links and table layout",
-          "repo": "agentic-robotics",
-          "date": "2026-12-10",
-          "time": "2026-12-11T06:40:58+00:00",
-          "beijing_hour": 6,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/agentic-robotics/commit/3ac0c9ef5329c1bc543c1a39936b2be17a42fa12"
-        },
-        {
-          "message": "docs(readme): add team learning notebook entry",
-          "repo": "agentic-robotics",
-          "date": "2026-12-10",
-          "time": "2026-12-11T06:38:04+00:00",
-          "beijing_hour": 6,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/agentic-robotics/commit/da6920758b34eb5b1c8cdbc1b94366749cdd97c7"
-        },
-        {
-          "message": "docs(team-learning): add harness SO-101 team learning notebooks",
-          "repo": "agentic-robotics",
-          "date": "2026-12-10",
-          "time": "2026-12-11T06:31:16+00:00",
-          "beijing_hour": 6,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/agentic-robotics/commit/038e822f9d3e54e9a2092abf874559c196d12a84"
-        },
-        {
-          "message": "fix(simulation): support lower-layer tools and decision latency in replay.py",
-          "repo": "agentic-robotics",
-          "date": "2026-12-10",
-          "time": "2026-12-11T06:31:16+00:00",
-          "beijing_hour": 6,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/agentic-robotics/commit/7e3f5b3f41b4739a71c9dba1c1a10485ce2b09de"
-        },
-        {
-          "message": "docs(simulation): add experiment 7 and clean public SVG metadata",
-          "repo": "agentic-robotics",
-          "date": "2026-12-10",
-          "time": "2026-12-11T00:24:05+00:00",
-          "beijing_hour": 0,
-          "is_night_owl": true,
-          "url": "https://github.com/datawhalechina/agentic-robotics/commit/2afc8200c1d9a113432bbe4dff911b819ee995df"
-        }
-      ],
-      "active_days": 5,
-      "avg_commits_per_day": 5.2
-    },
-    "ruyiluo": {
-      "total_commits": 3,
-      "repos": [
-        "fun-rec"
-      ],
-      "repo_commits": {
-        "fun-rec": 3
-      },
-      "repo_count": 1,
-      "daily_commits": {
-        "2026-12-06": 3
-      },
-      "beijing_hourly_distribution": {
-        "18": 1,
-        "16": 2
-      },
-      "night_owl_commits": 0,
-      "night_owl_percentage": 0.0,
-      "commit_messages": [
-        {
-          "message": "Use target feature length in retrieval training samples",
-          "repo": "fun-rec",
-          "date": "2026-12-06",
-          "time": "2026-12-06T18:07:38+00:00",
-          "beijing_hour": 18,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/fun-rec/commit/32ceae58f70d55ff574a4002ea806883868f49b2"
-        },
-        {
-          "message": "Link the README to the companion code running guide",
-          "repo": "fun-rec",
-          "date": "2026-12-06",
-          "time": "2026-12-06T16:42:27+00:00",
-          "beijing_hour": 16,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/fun-rec/commit/259c57531417701763b4382bb29392689be97057"
-        },
-        {
-          "message": "Deploy updated book site and TensorFlow/PyTorch examples",
-          "repo": "fun-rec",
-          "date": "2026-12-06",
-          "time": "2026-12-06T16:31:20+00:00",
-          "beijing_hour": 16,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/fun-rec/commit/93801449a0f0e3f3d6dac3bb1b42726b917d670b"
-        }
-      ],
-      "active_days": 1,
-      "avg_commits_per_day": 3.0
-    },
     "lynnyulinlin-debug": {
-      "total_commits": 135,
+      "total_commits": 152,
       "repos": [
-        "hugging-infra",
         "signal-to-intelligence",
-        "cpp-llm-engine"
+        "cpp-llm-engine",
+        "hugging-infra"
       ],
       "repo_commits": {
-        "cpp-llm-engine": 14,
         "hugging-infra": 94,
+        "cpp-llm-engine": 31,
         "signal-to-intelligence": 27
       },
       "repo_count": 3,
       "daily_commits": {
         "2026-12-11": 16,
-        "2026-12-06": 9,
         "2026-12-10": 48,
         "2026-12-09": 35,
+        "2026-12-12": 17,
+        "2026-12-06": 9,
         "2026-12-07": 27
       },
       "beijing_hourly_distribution": {
         "0": 11,
-        "17": 2,
-        "19": 27,
+        "19": 35,
         "16": 5,
-        "23": 25,
+        "23": 29,
         "18": 9,
         "14": 5,
         "7": 8,
         "2": 30,
         "22": 11,
-        "21": 2
-      },
-      "night_owl_commits": 77,
-      "night_owl_percentage": 57.0,
-      "commit_messages": [
-        {
-          "message": "Merge pull request #38 from datawhalechina/ci/github-pages",
-          "repo": "cpp-llm-engine",
-          "date": "2026-12-11",
-          "time": "2026-12-12T00:18:22+00:00",
-          "beijing_hour": 0,
-          "is_night_owl": true,
-          "url": "https://github.com/datawhalechina/cpp-llm-engine/commit/db7ce21dd717f1794826603e8943a2785e7596f0"
-        },
-        {
-          "message": "docs: align README navigation and model scope",
-          "repo": "cpp-llm-engine",
-          "date": "2026-12-11",
-          "time": "2026-12-12T00:08:54+00:00",
-          "beijing_hour": 0,
-          "is_night_owl": true,
-          "url": "https://github.com/datawhalechina/cpp-llm-engine/commit/29c3dbd728f2e5aa090dc05b4093cd67b9015b89"
-        },
-        {
-          "message": "docs: link homepage chapters to tutorials and code",
-          "repo": "cpp-llm-engine",
-          "date": "2026-12-11",
-          "time": "2026-12-12T00:08:48+00:00",
-          "beijing_hour": 0,
-          "is_night_owl": true,
-          "url": "https://github.com/datawhalechina/cpp-llm-engine/commit/555cd7e246b8b380f4a5b5cbe471e5e9d50fb54e"
-        },
-        {
-          "message": "Merge pull request #37 from datawhalechina/ci/github-pages",
-          "repo": "cpp-llm-engine",
-          "date": "2026-12-11",
-          "time": "2026-12-11T17:44:45+00:00",
-          "beijing_hour": 17,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/cpp-llm-engine/commit/84a901d9164937bb5e1ce2a8da85e84af255a571"
-        },
-        {
-          "message": "ci: deploy validated documentation to GitHub Pages",
-          "repo": "cpp-llm-engine",
-          "date": "2026-12-11",
-          "time": "2026-12-11T17:15:15+00:00",
-          "beijing_hour": 17,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/cpp-llm-engine/commit/c719904fe9759ae3b4e8567e527f0dd01db3c944"
-        },
-        {
-          "message": "Merge pull request #35 from datawhalechina/test/smolvlm-mixed-request-lifecycle",
-          "repo": "cpp-llm-engine",
-          "date": "2026-12-06",
-          "time": "2026-12-06T19:41:31+00:00",
-          "beijing_hour": 19,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/cpp-llm-engine/commit/4b165734ecf82196114615771689ae2b7fd2f798"
-        },
-        {
-          "message": "docs: compare framework responsibilities and extension scope",
-          "repo": "cpp-llm-engine",
-          "date": "2026-12-06",
-          "time": "2026-12-06T19:23:52+00:00",
-          "beijing_hour": 19,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/cpp-llm-engine/commit/2a8c15c5c70dbaf3787347f6cb88df25678c854f"
-        },
-        {
-          "message": "docs: explain serving and mixed request lifecycles",
-          "repo": "cpp-llm-engine",
-          "date": "2026-12-06",
-          "time": "2026-12-06T19:23:45+00:00",
-          "beijing_hour": 19,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/cpp-llm-engine/commit/3974b73ce92c8e38f73ac3c7dbe349ea3121a394"
-        },
-        {
-          "message": "docs: align cache and scheduling contracts",
-          "repo": "cpp-llm-engine",
-          "date": "2026-12-06",
-          "time": "2026-12-06T19:23:39+00:00",
-          "beijing_hour": 19,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/cpp-llm-engine/commit/4466031fba6060a4d03ef60aed59dd6bb1e98905"
-        },
-        {
-          "message": "test: archive SmolVLM lifecycle validation evidence",
-          "repo": "cpp-llm-engine",
-          "date": "2026-12-06",
-          "time": "2026-12-06T19:23:32+00:00",
-          "beijing_hour": 19,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/cpp-llm-engine/commit/f62155afe96e2aba99aaa8b3facedcea896da223"
-        }
-      ],
-      "active_days": 5,
-      "avg_commits_per_day": 27.0
-    },
-    "muxiaoxiong": {
-      "total_commits": 10,
-      "repos": [
-        "mini-workbuddy"
-      ],
-      "repo_commits": {
-        "mini-workbuddy": 10
-      },
-      "repo_count": 1,
-      "daily_commits": {
-        "2026-12-12": 4,
-        "2026-12-10": 3,
-        "2026-12-08": 1,
-        "2026-12-07": 2
-      },
-      "beijing_hourly_distribution": {
-        "12": 1,
-        "11": 1,
-        "9": 2,
-        "21": 1,
-        "15": 1,
-        "14": 1,
-        "16": 1,
+        "21": 7,
         "17": 2
       },
-      "night_owl_commits": 0,
-      "night_owl_percentage": 0.0,
+      "night_owl_commits": 81,
+      "night_owl_percentage": 53.3,
       "commit_messages": [
         {
-          "message": "优化第4章的描述",
-          "repo": "mini-workbuddy",
-          "date": "2026-12-12",
-          "time": "2026-12-12T12:32:09+00:00",
-          "beijing_hour": 12,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/mini-workbuddy/commit/6edb6709f9e3ed9278b472a4feb4abb69a21305d"
+          "message": "Merge pull request #360 from datawhalechina/docs/redesign-learning-map",
+          "repo": "hugging-infra",
+          "date": "2026-12-11",
+          "time": "2026-12-12T00:28:12+00:00",
+          "beijing_hour": 0,
+          "is_night_owl": true,
+          "url": "https://github.com/datawhalechina/hugging-infra/commit/1230633f0a7436335f1a6ae3d112551be135e224"
         },
         {
-          "message": "优化第3章的模糊表述",
-          "repo": "mini-workbuddy",
-          "date": "2026-12-12",
-          "time": "2026-12-12T11:33:56+00:00",
-          "beijing_hour": 11,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/mini-workbuddy/commit/0350f0694bc8334792958839904ff5fe88a2c9df"
+          "message": "docs: organize group introductions by learning question",
+          "repo": "hugging-infra",
+          "date": "2026-12-11",
+          "time": "2026-12-12T00:21:05+00:00",
+          "beijing_hour": 0,
+          "is_night_owl": true,
+          "url": "https://github.com/datawhalechina/hugging-infra/commit/4174a4b8a0978bd2f98ada75282f523128b43a22"
         },
         {
-          "message": "优化第2章的表述，解决部分内容表述模糊的问题",
-          "repo": "mini-workbuddy",
-          "date": "2026-12-12",
-          "time": "2026-12-12T09:47:31+00:00",
-          "beijing_hour": 9,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/mini-workbuddy/commit/31069dd6a721b74ab0866ca481175d069553b975"
+          "message": "docs: shorten Part introductions and clarify learning routes",
+          "repo": "hugging-infra",
+          "date": "2026-12-11",
+          "time": "2026-12-12T00:21:05+00:00",
+          "beijing_hour": 0,
+          "is_night_owl": true,
+          "url": "https://github.com/datawhalechina/hugging-infra/commit/c14b9c16f71f14accd6c227849479f6ad1f4582f"
         },
         {
-          "message": "优化第一章的表述",
-          "repo": "mini-workbuddy",
-          "date": "2026-12-12",
-          "time": "2026-12-12T09:36:13+00:00",
-          "beijing_hour": 9,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/mini-workbuddy/commit/2673562ee82dd164899039b64e5bcbb7af4df82b"
+          "message": "docs: streamline the cross-topic reading guide",
+          "repo": "hugging-infra",
+          "date": "2026-12-11",
+          "time": "2026-12-12T00:21:05+00:00",
+          "beijing_hour": 0,
+          "is_night_owl": true,
+          "url": "https://github.com/datawhalechina/hugging-infra/commit/3a0f9c1c067b109632c9b3f73a57aa58f19dc428"
         },
         {
-          "message": "优化2-6章部分表述",
-          "repo": "mini-workbuddy",
-          "date": "2026-12-10",
-          "time": "2026-12-10T21:49:02+00:00",
-          "beijing_hour": 21,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/mini-workbuddy/commit/ecb8451c7f6b62ac586f56a0a47dd5374efdbd99"
+          "message": "docs: extend adaptive reading widths across tutorial pages",
+          "repo": "hugging-infra",
+          "date": "2026-12-11",
+          "time": "2026-12-12T00:21:05+00:00",
+          "beijing_hour": 0,
+          "is_night_owl": true,
+          "url": "https://github.com/datawhalechina/hugging-infra/commit/ca8cbab03507b2fcfcdf6c283988f85ac4708aa6"
         },
         {
-          "message": "进一步优化1-2章部分章节语句描述",
-          "repo": "mini-workbuddy",
-          "date": "2026-12-10",
-          "time": "2026-12-10T15:21:01+00:00",
-          "beijing_hour": 15,
+          "message": "Merge pull request #342 from luoclab/codex/inference-intro-main",
+          "repo": "hugging-infra",
+          "date": "2026-12-11",
+          "time": "2026-12-11T19:22:13+00:00",
+          "beijing_hour": 19,
           "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/mini-workbuddy/commit/dea1f714bc45f62f216dc8c4aaa315a54709a0f8"
+          "url": "https://github.com/datawhalechina/hugging-infra/commit/59cf9742c425dac40c87372b6a846e4780a2ddc8"
         },
         {
-          "message": "优化了1-2章节部分概念表述不清楚的情况",
-          "repo": "mini-workbuddy",
-          "date": "2026-12-10",
-          "time": "2026-12-10T14:42:25+00:00",
-          "beijing_hour": 14,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/mini-workbuddy/commit/9b102f0a5aa708721ea927d34d0f8614dc694b16"
-        },
-        {
-          "message": "Revise content navigation in README",
-          "repo": "mini-workbuddy",
-          "date": "2026-12-08",
-          "time": "2026-12-08T16:06:17+00:00",
+          "message": "Merge pull request #341 from datawhalechina/docs/redesign-learning-map",
+          "repo": "hugging-infra",
+          "date": "2026-12-11",
+          "time": "2026-12-11T16:28:07+00:00",
           "beijing_hour": 16,
           "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/mini-workbuddy/commit/a964757a315901dfc698b9f8b5be763adedf8d47"
+          "url": "https://github.com/datawhalechina/hugging-infra/commit/bcd530ccfed80b8097bf6ba53a62657eaaeb8242"
         },
         {
-          "message": "Update README to enhance clarity and focus",
-          "repo": "mini-workbuddy",
-          "date": "2026-12-07",
-          "time": "2026-12-07T17:32:32+00:00",
-          "beijing_hour": 17,
+          "message": "docs: center the three-column layout on wide screens",
+          "repo": "hugging-infra",
+          "date": "2026-12-11",
+          "time": "2026-12-11T16:22:27+00:00",
+          "beijing_hour": 16,
           "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/mini-workbuddy/commit/2eea55ff7f99e54c3a5835ddece1cce4961f69fe"
+          "url": "https://github.com/datawhalechina/hugging-infra/commit/e500ce4047b56038bf02009579f5b2c6170cab27"
         },
         {
-          "message": "Update README.md",
-          "repo": "mini-workbuddy",
-          "date": "2026-12-07",
-          "time": "2026-12-07T17:24:17+00:00",
-          "beijing_hour": 17,
+          "message": "docs: standardize hardware labels in chapter metadata",
+          "repo": "hugging-infra",
+          "date": "2026-12-11",
+          "time": "2026-12-11T16:22:27+00:00",
+          "beijing_hour": 16,
           "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/mini-workbuddy/commit/9a390c22fd4c77ece9e765d4b63a474635effcae"
+          "url": "https://github.com/datawhalechina/hugging-infra/commit/19215a11ceb96b2c64e1a160474326290ed337ac"
+        },
+        {
+          "message": "docs: refine chapter outlines and mobile formula layout",
+          "repo": "hugging-infra",
+          "date": "2026-12-11",
+          "time": "2026-12-11T16:22:27+00:00",
+          "beijing_hour": 16,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/hugging-infra/commit/37cbc33fbc9f63446f1645d1e5d9814f8c0258a3"
         }
       ],
-      "active_days": 4,
-      "avg_commits_per_day": 2.5
-    },
-    "qiwang067": {
-      "total_commits": 2,
-      "repos": [
-        "leedl-tutorial"
-      ],
-      "repo_commits": {
-        "leedl-tutorial": 2
-      },
-      "repo_count": 1,
-      "daily_commits": {
-        "2026-12-07": 2
-      },
-      "beijing_hourly_distribution": {
-        "15": 2
-      },
-      "night_owl_commits": 0,
-      "night_owl_percentage": 0.0,
-      "commit_messages": [
-        {
-          "message": "Delete Homework/HW7_Bert/hw7_train.json",
-          "repo": "leedl-tutorial",
-          "date": "2026-12-07",
-          "time": "2026-12-07T15:33:21+00:00",
-          "beijing_hour": 15,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/leedl-tutorial/commit/f903ed8b774d15b9dfd004ef0d2d440baf2764e6"
-        },
-        {
-          "message": "Delete Homework/HW7_Bert/hw7_test.json",
-          "repo": "leedl-tutorial",
-          "date": "2026-12-07",
-          "time": "2026-12-07T15:31:50+00:00",
-          "beijing_hour": 15,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/leedl-tutorial/commit/a255f987029c8a517c8007d1214688e43a917f2c"
-        }
-      ],
-      "active_days": 1,
-      "avg_commits_per_day": 2.0
-    },
-    "zhzspace": {
-      "total_commits": 3,
-      "repos": [
-        "agentic-robotics"
-      ],
-      "repo_commits": {
-        "agentic-robotics": 3
-      },
-      "repo_count": 1,
-      "daily_commits": {
-        "2026-12-12": 3
-      },
-      "beijing_hourly_distribution": {
-        "10": 1,
-        "9": 2
-      },
-      "night_owl_commits": 0,
-      "night_owl_percentage": 0.0,
-      "commit_messages": [
-        {
-          "message": "docs(readme): restore automatic logo theme switching",
-          "repo": "agentic-robotics",
-          "date": "2026-12-12",
-          "time": "2026-12-12T10:00:57+00:00",
-          "beijing_hour": 10,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/agentic-robotics/commit/d37e7fe96242496d993f6b74aab6eb3bb5a42c30"
-        },
-        {
-          "message": "docs(readme): use approved light theme AMD logo",
-          "repo": "agentic-robotics",
-          "date": "2026-12-12",
-          "time": "2026-12-12T09:57:09+00:00",
-          "beijing_hour": 9,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/agentic-robotics/commit/f5b1c3b96bc6e89945bd14478bb3f562a766923c"
-        },
-        {
-          "message": "docs(readme): add AMD University Program support logo",
-          "repo": "agentic-robotics",
-          "date": "2026-12-12",
-          "time": "2026-12-12T09:27:14+00:00",
-          "beijing_hour": 9,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/agentic-robotics/commit/a2e88de6f7ea13a2eba68e4db2bc943aaae28283"
-        }
-      ],
-      "active_days": 1,
-      "avg_commits_per_day": 3.0
-    },
-    "1985312383": {
-      "total_commits": 10,
-      "repos": [
-        "torch-rechub"
-      ],
-      "repo_commits": {
-        "torch-rechub": 10
-      },
-      "repo_count": 1,
-      "daily_commits": {
-        "2026-12-07": 2,
-        "2026-12-06": 7,
-        "2026-12-05": 1
-      },
-      "beijing_hourly_distribution": {
-        "11": 3,
-        "15": 5,
-        "13": 1,
-        "5": 1
-      },
-      "night_owl_commits": 1,
-      "night_owl_percentage": 10.0,
-      "commit_messages": [
-        {
-          "message": "Merge pull request #304 from 1985312383/pr/redesign-doc-diagrams",
-          "repo": "torch-rechub",
-          "date": "2026-12-07",
-          "time": "2026-12-07T11:13:47+00:00",
-          "beijing_hour": 11,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/torch-rechub/commit/37f807518cf6b71cf099da9e1d4295d25c85152a"
-        },
-        {
-          "message": "Redesign bilingual documentation architecture SVG diagrams",
-          "repo": "torch-rechub",
-          "date": "2026-12-07",
-          "time": "2026-12-07T11:12:20+00:00",
-          "beijing_hour": 11,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/torch-rechub/commit/6c67c22de744351d10747330bbb9843f97261965"
-        },
-        {
-          "message": "Merge pull request #303 from 1985312383/pr/fix-docs-pages-redirects",
-          "repo": "torch-rechub",
-          "date": "2026-12-06",
-          "time": "2026-12-06T15:50:49+00:00",
-          "beijing_hour": 15,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/torch-rechub/commit/a284d6351cb9adfe5d88e330f04bce283449a6f8"
-        },
-        {
-          "message": "Serve documentation pages directly for legacy GitHub Pages URLs",
-          "repo": "torch-rechub",
-          "date": "2026-12-06",
-          "time": "2026-12-06T15:46:35+00:00",
-          "beijing_hour": 15,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/torch-rechub/commit/6302c2579dbd0ec44b5b7abe5b770651792d3063"
-        },
-        {
-          "message": "Merge pull request #302 from 1985312383/pr-redesign-docs",
-          "repo": "torch-rechub",
-          "date": "2026-12-06",
-          "time": "2026-12-06T15:34:28+00:00",
-          "beijing_hour": 15,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/torch-rechub/commit/d024335edea7e79ed84c0a19970fdc7a602547c0"
-        },
-        {
-          "message": "Update blume.config.ts",
-          "repo": "torch-rechub",
-          "date": "2026-12-06",
-          "time": "2026-12-06T15:28:28+00:00",
-          "beijing_hour": 15,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/torch-rechub/commit/c18918930a35f3ce9270f9c7e8765cf6512dbdc9"
-        },
-        {
-          "message": "Refresh documentation home and install guides",
-          "repo": "torch-rechub",
-          "date": "2026-12-06",
-          "time": "2026-12-06T15:18:21+00:00",
-          "beijing_hour": 15,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/torch-rechub/commit/ceef4b7a2725490a826688dafd40855becfb96a7"
-        },
-        {
-          "message": "Migrate bilingual documentation to Blume 2.2.7",
-          "repo": "torch-rechub",
-          "date": "2026-12-06",
-          "time": "2026-12-06T13:26:53+00:00",
-          "beijing_hour": 13,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/torch-rechub/commit/7a90e30d94a936a540b29cad6561a992503dc3bb"
-        },
-        {
-          "message": "Expand English documentation and tutorials",
-          "repo": "torch-rechub",
-          "date": "2026-12-06",
-          "time": "2026-12-06T11:29:29+00:00",
-          "beijing_hour": 11,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/torch-rechub/commit/3dbe48a4671f7c7826d618fbf4be77b532c8eb5d"
-        },
-        {
-          "message": "Revamp Chinese documentation and tutorials",
-          "repo": "torch-rechub",
-          "date": "2026-12-05",
-          "time": "2026-12-06T05:29:58+00:00",
-          "beijing_hour": 5,
-          "is_night_owl": true,
-          "url": "https://github.com/datawhalechina/torch-rechub/commit/29f453c64e441b543f6d6d6eca346ba9d53d6d67"
-        }
-      ],
-      "active_days": 3,
-      "avg_commits_per_day": 3.3333333333333335
+      "active_days": 6,
+      "avg_commits_per_day": 25.333333333333332
     },
     "luoclab": {
       "total_commits": 1,
@@ -1522,6 +712,630 @@
       "active_days": 1,
       "avg_commits_per_day": 1.0
     },
+    "curiousx": {
+      "total_commits": 2,
+      "repos": [
+        "easy-rl"
+      ],
+      "repo_commits": {
+        "easy-rl": 2
+      },
+      "repo_count": 1,
+      "daily_commits": {
+        "2026-12-07": 2
+      },
+      "beijing_hourly_distribution": {
+        "21": 2
+      },
+      "night_owl_commits": 0,
+      "night_owl_percentage": 0.0,
+      "commit_messages": [
+        {
+          "message": "补充纸质版第 13 页确定性策略定义勘误",
+          "repo": "easy-rl",
+          "date": "2026-12-07",
+          "time": "2026-12-07T21:53:16+00:00",
+          "beijing_hour": 21,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/easy-rl/commit/e40ddcf777d46a37b67f7cd0dec26c9b5f3d4494"
+        },
+        {
+          "message": "修正第 1 章确定性策略的定义",
+          "repo": "easy-rl",
+          "date": "2026-12-07",
+          "time": "2026-12-07T21:49:53+00:00",
+          "beijing_hour": 21,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/easy-rl/commit/871d43319e6289ab44205e2ae995e476c1a96db8"
+        }
+      ],
+      "active_days": 1,
+      "avg_commits_per_day": 2.0
+    },
+    "bokang-ugent": {
+      "total_commits": 32,
+      "repos": [
+        "fun-rec",
+        "agentic-robotics"
+      ],
+      "repo_commits": {
+        "agentic-robotics": 31,
+        "fun-rec": 1
+      },
+      "repo_count": 2,
+      "daily_commits": {
+        "2026-12-13": 1,
+        "2026-12-12": 8,
+        "2026-12-11": 1,
+        "2026-12-10": 11,
+        "2026-12-09": 6,
+        "2026-12-06": 5
+      },
+      "beijing_hourly_distribution": {
+        "15": 1,
+        "4": 4,
+        "3": 4,
+        "2": 2,
+        "1": 2,
+        "21": 2,
+        "17": 2,
+        "16": 2,
+        "5": 1,
+        "6": 5,
+        "0": 1,
+        "22": 3,
+        "14": 1,
+        "7": 1,
+        "20": 1
+      },
+      "night_owl_commits": 17,
+      "night_owl_percentage": 53.1,
+      "commit_messages": [
+        {
+          "message": "docs(simulation): align SO-101 labs and study notebooks and add bilingual demos",
+          "repo": "agentic-robotics",
+          "date": "2026-12-13",
+          "time": "2026-12-13T15:35:03+00:00",
+          "beijing_hour": 15,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/agentic-robotics/commit/9cd63634d5cc784199ff4636484c9e45aaa4110d"
+        },
+        {
+          "message": "docs: add X-Harness and RoboDojo examples to theory chapters",
+          "repo": "agentic-robotics",
+          "date": "2026-12-12",
+          "time": "2026-12-13T04:37:22+00:00",
+          "beijing_hour": 4,
+          "is_night_owl": true,
+          "url": "https://github.com/datawhalechina/agentic-robotics/commit/3d81fe53c47c6e6cc3256d362f6569807659a347"
+        },
+        {
+          "message": "docs(readme): localize the banner for the English edition",
+          "repo": "agentic-robotics",
+          "date": "2026-12-12",
+          "time": "2026-12-13T03:02:29+00:00",
+          "beijing_hour": 3,
+          "is_night_owl": true,
+          "url": "https://github.com/datawhalechina/agentic-robotics/commit/fcff36993681e1af85700373e7b9c0d84ff4e40a"
+        },
+        {
+          "message": "docs(readme): add English overview and language switcher",
+          "repo": "agentic-robotics",
+          "date": "2026-12-12",
+          "time": "2026-12-13T02:56:22+00:00",
+          "beijing_hour": 2,
+          "is_night_owl": true,
+          "url": "https://github.com/datawhalechina/agentic-robotics/commit/3f2daeac810cdcf3a7d823f5ee5344911b60ba0f"
+        },
+        {
+          "message": "docs(team-learning): refine tasks 4–6 and streamline optional exercises",
+          "repo": "agentic-robotics",
+          "date": "2026-12-12",
+          "time": "2026-12-13T01:54:58+00:00",
+          "beijing_hour": 1,
+          "is_night_owl": true,
+          "url": "https://github.com/datawhalechina/agentic-robotics/commit/78e4f1f67f8d340020091af946a7f5caa6218149"
+        },
+        {
+          "message": "docs(team-learning): refine tasks 1–3 and separate optional exercises",
+          "repo": "agentic-robotics",
+          "date": "2026-12-12",
+          "time": "2026-12-12T21:03:37+00:00",
+          "beijing_hour": 21,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/agentic-robotics/commit/526244a2490bed7ed2586549ec4d421774bc3735"
+        },
+        {
+          "message": "docs(readme): correct laptop perspective in banner",
+          "repo": "agentic-robotics",
+          "date": "2026-12-12",
+          "time": "2026-12-12T17:18:58+00:00",
+          "beijing_hour": 17,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/agentic-robotics/commit/704a2c55a7ac1a624e5507c14f54edaf1a7e0b4d"
+        },
+        {
+          "message": "docs(team-learning): update AMD setup guide and ignore local keys",
+          "repo": "agentic-robotics",
+          "date": "2026-12-12",
+          "time": "2026-12-12T17:18:58+00:00",
+          "beijing_hour": 17,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/agentic-robotics/commit/32ef8e02eb00af71d0bbb1ce216d3678ac0cf449"
+        },
+        {
+          "message": "docs(readme): clarify project and team learning guides",
+          "repo": "agentic-robotics",
+          "date": "2026-12-12",
+          "time": "2026-12-12T16:45:05+00:00",
+          "beijing_hour": 16,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/agentic-robotics/commit/467d50671a83ab4a7bf60857d09a69e71a7fc8d6"
+        },
+        {
+          "message": "docs(team-learning): add AMD Token Factory LLM guide",
+          "repo": "agentic-robotics",
+          "date": "2026-12-11",
+          "time": "2026-12-12T05:16:52+00:00",
+          "beijing_hour": 5,
+          "is_night_owl": true,
+          "url": "https://github.com/datawhalechina/agentic-robotics/commit/970bfcf82917c85e389aa25b7ef7c1a081208546"
+        }
+      ],
+      "active_days": 6,
+      "avg_commits_per_day": 5.333333333333333
+    },
+    "zhzspace": {
+      "total_commits": 3,
+      "repos": [
+        "agentic-robotics"
+      ],
+      "repo_commits": {
+        "agentic-robotics": 3
+      },
+      "repo_count": 1,
+      "daily_commits": {
+        "2026-12-12": 3
+      },
+      "beijing_hourly_distribution": {
+        "10": 1,
+        "9": 2
+      },
+      "night_owl_commits": 0,
+      "night_owl_percentage": 0.0,
+      "commit_messages": [
+        {
+          "message": "docs(readme): restore automatic logo theme switching",
+          "repo": "agentic-robotics",
+          "date": "2026-12-12",
+          "time": "2026-12-12T10:00:57+00:00",
+          "beijing_hour": 10,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/agentic-robotics/commit/d37e7fe96242496d993f6b74aab6eb3bb5a42c30"
+        },
+        {
+          "message": "docs(readme): use approved light theme AMD logo",
+          "repo": "agentic-robotics",
+          "date": "2026-12-12",
+          "time": "2026-12-12T09:57:09+00:00",
+          "beijing_hour": 9,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/agentic-robotics/commit/f5b1c3b96bc6e89945bd14478bb3f562a766923c"
+        },
+        {
+          "message": "docs(readme): add AMD University Program support logo",
+          "repo": "agentic-robotics",
+          "date": "2026-12-12",
+          "time": "2026-12-12T09:27:14+00:00",
+          "beijing_hour": 9,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/agentic-robotics/commit/a2e88de6f7ea13a2eba68e4db2bc943aaae28283"
+        }
+      ],
+      "active_days": 1,
+      "avg_commits_per_day": 3.0
+    },
+    "Ccyest": {
+      "total_commits": 14,
+      "repos": [
+        "zero-to-sglang"
+      ],
+      "repo_commits": {
+        "zero-to-sglang": 14
+      },
+      "repo_count": 1,
+      "daily_commits": {
+        "2026-12-12": 2,
+        "2026-12-10": 2,
+        "2026-12-07": 10
+      },
+      "beijing_hourly_distribution": {
+        "17": 2,
+        "15": 4,
+        "16": 6,
+        "14": 2
+      },
+      "night_owl_commits": 0,
+      "night_owl_percentage": 0.0,
+      "commit_messages": [
+        {
+          "message": "Merge pull request #145 from datawhalechina/hackathon-adp-link",
+          "repo": "zero-to-sglang",
+          "date": "2026-12-12",
+          "time": "2026-12-12T17:13:08+00:00",
+          "beijing_hour": 17,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/zero-to-sglang/commit/8beab56503d7b0b01b12bf43e2fbd8120dafd959"
+        },
+        {
+          "message": "hackathon: add the event ADP link, defer compute claim steps to email",
+          "repo": "zero-to-sglang",
+          "date": "2026-12-12",
+          "time": "2026-12-12T17:12:04+00:00",
+          "beijing_hour": 17,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/zero-to-sglang/commit/f1b21055db8266bf90994cc9d5ed571a690332ce"
+        },
+        {
+          "message": "Merge pull request #143 from datawhalechina/hackathon-register-link",
+          "repo": "zero-to-sglang",
+          "date": "2026-12-10",
+          "time": "2026-12-10T15:54:19+00:00",
+          "beijing_hour": 15,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/zero-to-sglang/commit/4b204d477acf4ea34dfdadb49dff2e1c5a9abd89"
+        },
+        {
+          "message": "hackathon: link the ModelScope registration page",
+          "repo": "zero-to-sglang",
+          "date": "2026-12-10",
+          "time": "2026-12-10T15:53:25+00:00",
+          "beijing_hour": 15,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/zero-to-sglang/commit/ee0d597c0b25296896eaca57b5bbafe5f0123a3a"
+        },
+        {
+          "message": "Merge pull request #140 from datawhalechina/hackathon-datawhale-blue-logo",
+          "repo": "zero-to-sglang",
+          "date": "2026-12-07",
+          "time": "2026-12-07T16:54:50+00:00",
+          "beijing_hour": 16,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/zero-to-sglang/commit/deaa48bc6d8b3efe31e6038d1e313ee4b8f7ba45"
+        },
+        {
+          "message": "hackathon: use the blue Datawhale logo on dark backgrounds",
+          "repo": "zero-to-sglang",
+          "date": "2026-12-07",
+          "time": "2026-12-07T16:53:43+00:00",
+          "beijing_hour": 16,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/zero-to-sglang/commit/9c5de1bad25c94c955520876b628bfb98f70bfd2"
+        },
+        {
+          "message": "Merge pull request #139 from datawhalechina/hackathon-opt-award-gpu-fx",
+          "repo": "zero-to-sglang",
+          "date": "2026-12-07",
+          "time": "2026-12-07T16:22:29+00:00",
+          "beijing_hour": 16,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/zero-to-sglang/commit/5d6b6d866a28f98ca77e167aae38ff2656d3ab23"
+        },
+        {
+          "message": "hackathon: add the graphics card animation to the optimization award card, drop its tag",
+          "repo": "zero-to-sglang",
+          "date": "2026-12-07",
+          "time": "2026-12-07T16:21:24+00:00",
+          "beijing_hour": 16,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/zero-to-sglang/commit/921ded7c0a4d3c57c8709dc3047b5cd9da11ebfa"
+        },
+        {
+          "message": "Merge pull request #138 from datawhalechina/hackathon-opt-award-gpu",
+          "repo": "zero-to-sglang",
+          "date": "2026-12-07",
+          "time": "2026-12-07T16:16:51+00:00",
+          "beijing_hour": 16,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/zero-to-sglang/commit/94d64e18e30565dbd4e50dbbcb7fafa3f495b839"
+        },
+        {
+          "message": "hackathon: best inference optimization award now includes the RX 9070 XT card",
+          "repo": "zero-to-sglang",
+          "date": "2026-12-07",
+          "time": "2026-12-07T16:15:40+00:00",
+          "beijing_hour": 16,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/zero-to-sglang/commit/4e1fe4a49564d8f5ef93901b88ded0e60bdd0a72"
+        }
+      ],
+      "active_days": 3,
+      "avg_commits_per_day": 4.666666666666667
+    },
+    "BraveBeter": {
+      "total_commits": 1,
+      "repos": [
+        "zero-to-sglang"
+      ],
+      "repo_commits": {
+        "zero-to-sglang": 1
+      },
+      "repo_count": 1,
+      "daily_commits": {
+        "2026-12-08": 1
+      },
+      "beijing_hourly_distribution": {
+        "18": 1
+      },
+      "night_owl_commits": 0,
+      "night_owl_percentage": 0.0,
+      "commit_messages": [
+        {
+          "message": "docs(ch8): fix evicted -> evictable description for available_size (#142)",
+          "repo": "zero-to-sglang",
+          "date": "2026-12-08",
+          "time": "2026-12-08T18:40:26+00:00",
+          "beijing_hour": 18,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/zero-to-sglang/commit/3923df6085c58238143317d34b39b2c2ee48639d"
+        }
+      ],
+      "active_days": 1,
+      "avg_commits_per_day": 1.0
+    },
+    "1iyouzhen": {
+      "total_commits": 1,
+      "repos": [
+        "diy-llm"
+      ],
+      "repo_commits": {
+        "diy-llm": 1
+      },
+      "repo_count": 1,
+      "daily_commits": {
+        "2026-12-12": 1
+      },
+      "beijing_hourly_distribution": {
+        "20": 1
+      },
+      "night_owl_commits": 0,
+      "night_owl_percentage": 0.0,
+      "commit_messages": [
+        {
+          "message": "fix(zh/ch2): 修正第2章分词器中的原则性错误并精简冗余表达 (#128)",
+          "repo": "diy-llm",
+          "date": "2026-12-12",
+          "time": "2026-12-12T20:15:36+00:00",
+          "beijing_hour": 20,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/diy-llm/commit/1fba09c35301f6cd686716d66bd70efb690abc19"
+        }
+      ],
+      "active_days": 1,
+      "avg_commits_per_day": 1.0
+    },
+    "xuhu0115": {
+      "total_commits": 2,
+      "repos": [
+        "diy-llm"
+      ],
+      "repo_commits": {
+        "diy-llm": 2
+      },
+      "repo_count": 1,
+      "daily_commits": {
+        "2026-12-10": 2
+      },
+      "beijing_hourly_distribution": {
+        "19": 2
+      },
+      "night_owl_commits": 0,
+      "night_owl_percentage": 0.0,
+      "commit_messages": [
+        {
+          "message": "docs: 新增第1章 SwanLab 使用介绍并更新导航与目录",
+          "repo": "diy-llm",
+          "date": "2026-12-10",
+          "time": "2026-12-10T19:56:11+00:00",
+          "beijing_hour": 19,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/diy-llm/commit/4d8d4a0a3f26871b90d6806560dfbd8fe19e1c45"
+        },
+        {
+          "message": "docs: 添加配套视频链接（B站、小红书）",
+          "repo": "diy-llm",
+          "date": "2026-12-10",
+          "time": "2026-12-10T19:50:48+00:00",
+          "beijing_hour": 19,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/diy-llm/commit/44699727e16a9e2be171d588fcf5b14b8fd2fde0"
+        }
+      ],
+      "active_days": 1,
+      "avg_commits_per_day": 2.0
+    },
+    "qiwang067": {
+      "total_commits": 2,
+      "repos": [
+        "leedl-tutorial"
+      ],
+      "repo_commits": {
+        "leedl-tutorial": 2
+      },
+      "repo_count": 1,
+      "daily_commits": {
+        "2026-12-07": 2
+      },
+      "beijing_hourly_distribution": {
+        "15": 2
+      },
+      "night_owl_commits": 0,
+      "night_owl_percentage": 0.0,
+      "commit_messages": [
+        {
+          "message": "Delete Homework/HW7_Bert/hw7_train.json",
+          "repo": "leedl-tutorial",
+          "date": "2026-12-07",
+          "time": "2026-12-07T15:33:21+00:00",
+          "beijing_hour": 15,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/leedl-tutorial/commit/f903ed8b774d15b9dfd004ef0d2d440baf2764e6"
+        },
+        {
+          "message": "Delete Homework/HW7_Bert/hw7_test.json",
+          "repo": "leedl-tutorial",
+          "date": "2026-12-07",
+          "time": "2026-12-07T15:31:50+00:00",
+          "beijing_hour": 15,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/leedl-tutorial/commit/a255f987029c8a517c8007d1214688e43a917f2c"
+        }
+      ],
+      "active_days": 1,
+      "avg_commits_per_day": 2.0
+    },
+    "zouyuheng1": {
+      "total_commits": 1,
+      "repos": [
+        "llm-cookbook"
+      ],
+      "repo_commits": {
+        "llm-cookbook": 1
+      },
+      "repo_count": 1,
+      "daily_commits": {
+        "2026-12-07": 1
+      },
+      "beijing_hourly_distribution": {
+        "13": 1
+      },
+      "night_owl_commits": 0,
+      "night_owl_percentage": 0.0,
+      "commit_messages": [
+        {
+          "message": "fix: 清理 ReAct 风险输出并改用技术问答示例",
+          "repo": "llm-cookbook",
+          "date": "2026-12-07",
+          "time": "2026-12-07T13:10:05+00:00",
+          "beijing_hour": 13,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/llm-cookbook/commit/3c336be6dead390ce6f9472517663875cc4645d0"
+        }
+      ],
+      "active_days": 1,
+      "avg_commits_per_day": 1.0
+    },
+    "Asparyame": {
+      "total_commits": 1,
+      "repos": [
+        "hello-mlsys"
+      ],
+      "repo_commits": {
+        "hello-mlsys": 1
+      },
+      "repo_count": 1,
+      "daily_commits": {
+        "2026-12-07": 1
+      },
+      "beijing_hourly_distribution": {
+        "21": 1
+      },
+      "night_owl_commits": 0,
+      "night_owl_percentage": 0.0,
+      "commit_messages": [
+        {
+          "message": "refactor(ch5,ch6): streamline section 5.5 calibration and section 6.6 sharding decision",
+          "repo": "hello-mlsys",
+          "date": "2026-12-07",
+          "time": "2026-12-07T21:55:50+00:00",
+          "beijing_hour": 21,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/hello-mlsys/commit/74229889d73d6c8af135004c8e73e245f656a993"
+        }
+      ],
+      "active_days": 1,
+      "avg_commits_per_day": 1.0
+    },
+    "youyoulyz": {
+      "total_commits": 2,
+      "repos": [
+        "hello-mlsys"
+      ],
+      "repo_commits": {
+        "hello-mlsys": 2
+      },
+      "repo_count": 1,
+      "daily_commits": {
+        "2026-12-07": 2
+      },
+      "beijing_hourly_distribution": {
+        "20": 2
+      },
+      "night_owl_commits": 0,
+      "night_owl_percentage": 0.0,
+      "commit_messages": [
+        {
+          "message": "Merge pull request #12 from youyoulyz/ch9-demos-prose",
+          "repo": "hello-mlsys",
+          "date": "2026-12-07",
+          "time": "2026-12-07T20:31:52+00:00",
+          "beijing_hour": 20,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/hello-mlsys/commit/9cee59d56eca5c6392f210b03c10744d0747291d"
+        },
+        {
+          "message": "feat(chapter9): add 9.1/9.2 chapter bodies and interactive demo suites",
+          "repo": "hello-mlsys",
+          "date": "2026-12-07",
+          "time": "2026-12-07T20:16:07+00:00",
+          "beijing_hour": 20,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/hello-mlsys/commit/bbf86073cc08ffaf453f0834b769c2626f330658"
+        }
+      ],
+      "active_days": 1,
+      "avg_commits_per_day": 2.0
+    },
+    "Ythreefires": {
+      "total_commits": 2,
+      "repos": [
+        "hello-mlsys"
+      ],
+      "repo_commits": {
+        "hello-mlsys": 2
+      },
+      "repo_count": 1,
+      "daily_commits": {
+        "2026-12-07": 2
+      },
+      "beijing_hourly_distribution": {
+        "17": 2
+      },
+      "night_owl_commits": 0,
+      "night_owl_percentage": 0.0,
+      "commit_messages": [
+        {
+          "message": "feat(chapter4): add interactive quantization and budget demos",
+          "repo": "hello-mlsys",
+          "date": "2026-12-07",
+          "time": "2026-12-07T17:44:05+00:00",
+          "beijing_hour": 17,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/hello-mlsys/commit/ce8216f638d226c420e1f0814593b87f077f5c54"
+        },
+        {
+          "message": "feat(chapter3): add interactive memory and KV cache demos",
+          "repo": "hello-mlsys",
+          "date": "2026-12-07",
+          "time": "2026-12-07T17:44:04+00:00",
+          "beijing_hour": 17,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/hello-mlsys/commit/b28b3f9973c515df51834e61157df51696d04ffa"
+        }
+      ],
+      "active_days": 1,
+      "avg_commits_per_day": 2.0
+    },
     "Weihong-Liu": {
       "total_commits": 2,
       "repos": [
@@ -1563,36 +1377,201 @@
       "active_days": 1,
       "avg_commits_per_day": 2.0
     },
-    "wenc-amdeng": {
+    "ruyiluo": {
       "total_commits": 1,
       "repos": [
-        "hello-gpu"
+        "fun-rec"
       ],
       "repo_commits": {
-        "hello-gpu": 1
+        "fun-rec": 1
       },
       "repo_count": 1,
       "daily_commits": {
         "2026-12-06": 1
       },
       "beijing_hourly_distribution": {
-        "14": 1
+        "18": 1
       },
       "night_owl_commits": 0,
       "night_owl_percentage": 0.0,
       "commit_messages": [
         {
-          "message": "fix(hello_gpu): build HIP cells on hosted PyTorch 2.9 images without ninja",
-          "repo": "hello-gpu",
+          "message": "Use target feature length in retrieval training samples",
+          "repo": "fun-rec",
           "date": "2026-12-06",
-          "time": "2026-12-06T14:17:13+00:00",
-          "beijing_hour": 14,
+          "time": "2026-12-06T18:07:38+00:00",
+          "beijing_hour": 18,
           "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/hello-gpu/commit/0d41f05fc4250c367e7b11b0908a074e90dfae39"
+          "url": "https://github.com/datawhalechina/fun-rec/commit/32ceae58f70d55ff574a4002ea806883868f49b2"
         }
       ],
       "active_days": 1,
       "avg_commits_per_day": 1.0
+    },
+    "muxiaoxiong": {
+      "total_commits": 14,
+      "repos": [
+        "mini-workbuddy"
+      ],
+      "repo_commits": {
+        "mini-workbuddy": 14
+      },
+      "repo_count": 1,
+      "daily_commits": {
+        "2026-12-13": 1,
+        "2026-12-12": 7,
+        "2026-12-10": 3,
+        "2026-12-08": 1,
+        "2026-12-07": 2
+      },
+      "beijing_hourly_distribution": {
+        "10": 1,
+        "23": 3,
+        "12": 1,
+        "11": 1,
+        "9": 2,
+        "21": 1,
+        "15": 1,
+        "14": 1,
+        "16": 1,
+        "17": 2
+      },
+      "night_owl_commits": 3,
+      "night_owl_percentage": 21.4,
+      "commit_messages": [
+        {
+          "message": "优化8 9 10章的内容表述",
+          "repo": "mini-workbuddy",
+          "date": "2026-12-13",
+          "time": "2026-12-13T10:34:43+00:00",
+          "beijing_hour": 10,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/mini-workbuddy/commit/248f977ff7be8580aaa24481911ac1515464a927"
+        },
+        {
+          "message": "优化第7章的表述",
+          "repo": "mini-workbuddy",
+          "date": "2026-12-12",
+          "time": "2026-12-12T23:59:20+00:00",
+          "beijing_hour": 23,
+          "is_night_owl": true,
+          "url": "https://github.com/datawhalechina/mini-workbuddy/commit/21ddc017a29e6d5b590cc1fefb4bf219d9afd22c"
+        },
+        {
+          "message": "优化第6章的表述",
+          "repo": "mini-workbuddy",
+          "date": "2026-12-12",
+          "time": "2026-12-12T23:40:11+00:00",
+          "beijing_hour": 23,
+          "is_night_owl": true,
+          "url": "https://github.com/datawhalechina/mini-workbuddy/commit/a9ecbe97568e9792978c58c26ba0bf90647a7597"
+        },
+        {
+          "message": "优化第5章的表述",
+          "repo": "mini-workbuddy",
+          "date": "2026-12-12",
+          "time": "2026-12-12T23:31:04+00:00",
+          "beijing_hour": 23,
+          "is_night_owl": true,
+          "url": "https://github.com/datawhalechina/mini-workbuddy/commit/7ead5a177f18d1718a5f8fa8df78527dc27e323d"
+        },
+        {
+          "message": "优化第4章的描述",
+          "repo": "mini-workbuddy",
+          "date": "2026-12-12",
+          "time": "2026-12-12T12:32:09+00:00",
+          "beijing_hour": 12,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/mini-workbuddy/commit/6edb6709f9e3ed9278b472a4feb4abb69a21305d"
+        },
+        {
+          "message": "优化第3章的模糊表述",
+          "repo": "mini-workbuddy",
+          "date": "2026-12-12",
+          "time": "2026-12-12T11:33:56+00:00",
+          "beijing_hour": 11,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/mini-workbuddy/commit/0350f0694bc8334792958839904ff5fe88a2c9df"
+        },
+        {
+          "message": "优化第2章的表述，解决部分内容表述模糊的问题",
+          "repo": "mini-workbuddy",
+          "date": "2026-12-12",
+          "time": "2026-12-12T09:47:31+00:00",
+          "beijing_hour": 9,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/mini-workbuddy/commit/31069dd6a721b74ab0866ca481175d069553b975"
+        },
+        {
+          "message": "优化第一章的表述",
+          "repo": "mini-workbuddy",
+          "date": "2026-12-12",
+          "time": "2026-12-12T09:36:13+00:00",
+          "beijing_hour": 9,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/mini-workbuddy/commit/2673562ee82dd164899039b64e5bcbb7af4df82b"
+        },
+        {
+          "message": "优化2-6章部分表述",
+          "repo": "mini-workbuddy",
+          "date": "2026-12-10",
+          "time": "2026-12-10T21:49:02+00:00",
+          "beijing_hour": 21,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/mini-workbuddy/commit/ecb8451c7f6b62ac586f56a0a47dd5374efdbd99"
+        },
+        {
+          "message": "进一步优化1-2章部分章节语句描述",
+          "repo": "mini-workbuddy",
+          "date": "2026-12-10",
+          "time": "2026-12-10T15:21:01+00:00",
+          "beijing_hour": 15,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/mini-workbuddy/commit/dea1f714bc45f62f216dc8c4aaa315a54709a0f8"
+        }
+      ],
+      "active_days": 5,
+      "avg_commits_per_day": 2.8
+    },
+    "1985312383": {
+      "total_commits": 2,
+      "repos": [
+        "torch-rechub"
+      ],
+      "repo_commits": {
+        "torch-rechub": 2
+      },
+      "repo_count": 1,
+      "daily_commits": {
+        "2026-12-07": 2
+      },
+      "beijing_hourly_distribution": {
+        "11": 2
+      },
+      "night_owl_commits": 0,
+      "night_owl_percentage": 0.0,
+      "commit_messages": [
+        {
+          "message": "Merge pull request #304 from 1985312383/pr/redesign-doc-diagrams",
+          "repo": "torch-rechub",
+          "date": "2026-12-07",
+          "time": "2026-12-07T11:13:47+00:00",
+          "beijing_hour": 11,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/torch-rechub/commit/37f807518cf6b71cf099da9e1d4295d25c85152a"
+        },
+        {
+          "message": "Redesign bilingual documentation architecture SVG diagrams",
+          "repo": "torch-rechub",
+          "date": "2026-12-07",
+          "time": "2026-12-07T11:12:20+00:00",
+          "beijing_hour": 11,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/torch-rechub/commit/6c67c22de744351d10747330bbb9843f97261965"
+        }
+      ],
+      "active_days": 1,
+      "avg_commits_per_day": 2.0
     },
     "2951121599": {
       "total_commits": 8,
@@ -1604,13 +1583,13 @@
       },
       "repo_count": 1,
       "daily_commits": {
+        "2026-12-12": 1,
         "2026-12-11": 1,
         "2026-12-10": 1,
         "2026-12-09": 1,
         "2026-12-08": 1,
         "2026-12-07": 1,
-        "2026-12-06": 2,
-        "2026-12-05": 1
+        "2026-12-06": 2
       },
       "beijing_hourly_distribution": {
         "23": 7,
@@ -1619,6 +1598,15 @@
       "night_owl_commits": 7,
       "night_owl_percentage": 87.5,
       "commit_messages": [
+        {
+          "message": "docs: 每日时效更新 2026-12-12",
+          "repo": "ai-wiki",
+          "date": "2026-12-12",
+          "time": "2026-12-12T23:07:47+00:00",
+          "beijing_hour": 23,
+          "is_night_owl": true,
+          "url": "https://github.com/datawhalechina/ai-wiki/commit/1771205f772a3f2b26e265929ee0426637edb301"
+        },
         {
           "message": "docs: 每日时效更新 2026-12-11",
           "repo": "ai-wiki",
@@ -1681,15 +1669,6 @@
           "beijing_hour": 20,
           "is_night_owl": false,
           "url": "https://github.com/datawhalechina/ai-wiki/commit/e2f28362f8d609fdad615c3ffd81b91febbc20a6"
-        },
-        {
-          "message": "docs: 每日时效更新 2026-12-05",
-          "repo": "ai-wiki",
-          "date": "2026-12-05",
-          "time": "2026-12-05T23:08:37+00:00",
-          "beijing_hour": 23,
-          "is_night_owl": true,
-          "url": "https://github.com/datawhalechina/ai-wiki/commit/ea640422e4540b8aa20af67dc71edf671ffab70b"
         }
       ],
       "active_days": 7,
@@ -1910,147 +1889,6 @@
       ],
       "active_days": 2,
       "avg_commits_per_day": 4.0
-    },
-    "Keyan0412": {
-      "total_commits": 4,
-      "repos": [
-        "hello-mlsys"
-      ],
-      "repo_commits": {
-        "hello-mlsys": 4
-      },
-      "repo_count": 1,
-      "daily_commits": {
-        "2026-12-07": 1,
-        "2026-12-05": 3
-      },
-      "beijing_hourly_distribution": {
-        "21": 1,
-        "7": 1,
-        "20": 2
-      },
-      "night_owl_commits": 0,
-      "night_owl_percentage": 0.0,
-      "commit_messages": [
-        {
-          "message": "refactor(ch5,ch6): streamline section 5.5 calibration and section 6.6 sharding decision",
-          "repo": "hello-mlsys",
-          "date": "2026-12-07",
-          "time": "2026-12-07T21:55:50+00:00",
-          "beijing_hour": 21,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/hello-mlsys/commit/74229889d73d6c8af135004c8e73e245f656a993"
-        },
-        {
-          "message": "refactor(ch6): polish chapter 6 notebooks and sync nominal interconnect comparison",
-          "repo": "hello-mlsys",
-          "date": "2026-12-05",
-          "time": "2026-12-06T07:05:04+00:00",
-          "beijing_hour": 7,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/hello-mlsys/commit/97edef5fc390a051e8d22494d3c780df6471ab3f"
-        },
-        {
-          "message": "feat(ch6): add interactive notebooks and archive legacy experiment scripts",
-          "repo": "hello-mlsys",
-          "date": "2026-12-05",
-          "time": "2026-12-05T20:23:47+00:00",
-          "beijing_hour": 20,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/hello-mlsys/commit/bcd48ca06241ac7a4a56e64eb6b897c96368ba4b"
-        },
-        {
-          "message": "chore(ch5): add nbformat cell IDs to chapter 5 notebooks",
-          "repo": "hello-mlsys",
-          "date": "2026-12-05",
-          "time": "2026-12-05T20:23:47+00:00",
-          "beijing_hour": 20,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/hello-mlsys/commit/1985888051bd7f2cf92bfa72a2f8487d4b1017a7"
-        }
-      ],
-      "active_days": 2,
-      "avg_commits_per_day": 2.0
-    },
-    "youyoulyz": {
-      "total_commits": 2,
-      "repos": [
-        "hello-mlsys"
-      ],
-      "repo_commits": {
-        "hello-mlsys": 2
-      },
-      "repo_count": 1,
-      "daily_commits": {
-        "2026-12-07": 2
-      },
-      "beijing_hourly_distribution": {
-        "20": 2
-      },
-      "night_owl_commits": 0,
-      "night_owl_percentage": 0.0,
-      "commit_messages": [
-        {
-          "message": "Merge pull request #12 from youyoulyz/ch9-demos-prose",
-          "repo": "hello-mlsys",
-          "date": "2026-12-07",
-          "time": "2026-12-07T20:31:52+00:00",
-          "beijing_hour": 20,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/hello-mlsys/commit/9cee59d56eca5c6392f210b03c10744d0747291d"
-        },
-        {
-          "message": "feat(chapter9): add 9.1/9.2 chapter bodies and interactive demo suites",
-          "repo": "hello-mlsys",
-          "date": "2026-12-07",
-          "time": "2026-12-07T20:16:07+00:00",
-          "beijing_hour": 20,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/hello-mlsys/commit/bbf86073cc08ffaf453f0834b769c2626f330658"
-        }
-      ],
-      "active_days": 1,
-      "avg_commits_per_day": 2.0
-    },
-    "Ythreefires": {
-      "total_commits": 2,
-      "repos": [
-        "hello-mlsys"
-      ],
-      "repo_commits": {
-        "hello-mlsys": 2
-      },
-      "repo_count": 1,
-      "daily_commits": {
-        "2026-12-07": 2
-      },
-      "beijing_hourly_distribution": {
-        "17": 2
-      },
-      "night_owl_commits": 0,
-      "night_owl_percentage": 0.0,
-      "commit_messages": [
-        {
-          "message": "feat(chapter4): add interactive quantization and budget demos",
-          "repo": "hello-mlsys",
-          "date": "2026-12-07",
-          "time": "2026-12-07T17:44:05+00:00",
-          "beijing_hour": 17,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/hello-mlsys/commit/ce8216f638d226c420e1f0814593b87f077f5c54"
-        },
-        {
-          "message": "feat(chapter3): add interactive memory and KV cache demos",
-          "repo": "hello-mlsys",
-          "date": "2026-12-07",
-          "time": "2026-12-07T17:44:04+00:00",
-          "beijing_hour": 17,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/hello-mlsys/commit/b28b3f9973c515df51834e61157df51696d04ffa"
-        }
-      ],
-      "active_days": 1,
-      "avg_commits_per_day": 2.0
     },
     "FuTseYi": {
       "total_commits": 2,
