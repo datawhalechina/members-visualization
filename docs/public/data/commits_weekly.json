@@ -1,103 +1,42 @@
 {
-  "update_time": "2026-12-21T01:04:03.756932",
+  "update_time": "2026-12-22T03:21:42.008069",
   "days_range": 7,
-  "total_commits": 124,
-  "total_repos": 17,
+  "total_commits": 131,
+  "total_repos": 16,
   "user_commits": {
     "jjyaoao": {
-      "total_commits": 29,
+      "total_commits": 30,
       "repos": [
         "hello-agents",
         "how-agentic"
       ],
       "repo_commits": {
-        "how-agentic": 7,
-        "hello-agents": 22
+        "hello-agents": 22,
+        "how-agentic": 8
       },
       "repo_count": 2,
       "daily_commits": {
-        "2026-12-20": 1,
+        "2026-12-16": 11,
         "2026-12-15": 17,
-        "2026-12-16": 11
+        "2026-12-21": 1,
+        "2026-12-20": 1
       },
       "beijing_hourly_distribution": {
-        "20": 6,
-        "0": 2,
-        "21": 5,
         "16": 1,
         "15": 3,
         "14": 6,
         "13": 1,
         "22": 1,
+        "21": 5,
+        "20": 6,
         "19": 3,
-        "17": 1
+        "17": 1,
+        "10": 1,
+        "0": 2
       },
       "night_owl_commits": 3,
-      "night_owl_percentage": 10.3,
+      "night_owl_percentage": 10.0,
       "commit_messages": [
-        {
-          "message": "docs: refresh WeChat reader group 4 QR code for December 20",
-          "repo": "how-agentic",
-          "date": "2026-12-20",
-          "time": "2026-12-20T20:37:25+00:00",
-          "beijing_hour": 20,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/how-agentic/commit/1b8684e37ecc2400ae9ebf12b7c02007b67d0309"
-        },
-        {
-          "message": "docs: add Turkish translation status to both READMEs",
-          "repo": "how-agentic",
-          "date": "2026-12-15",
-          "time": "2026-12-16T00:53:04+00:00",
-          "beijing_hour": 0,
-          "is_night_owl": true,
-          "url": "https://github.com/datawhalechina/how-agentic/commit/592614560a3f03ce61528180fc0fa3205abb494f"
-        },
-        {
-          "message": "feat(reader): add a language menu and support partial translations",
-          "repo": "how-agentic",
-          "date": "2026-12-15",
-          "time": "2026-12-16T00:34:54+00:00",
-          "beijing_hour": 0,
-          "is_night_owl": true,
-          "url": "https://github.com/datawhalechina/how-agentic/commit/44344d6312183e657abc0ef708bd2c5bc0f2c29e"
-        },
-        {
-          "message": "Merge pull request #16 from Liu567MAY/docs/companion-guide-8",
-          "repo": "how-agentic",
-          "date": "2026-12-15",
-          "time": "2026-12-15T21:21:06+00:00",
-          "beijing_hour": 21,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/how-agentic/commit/61537096737c48c28de09ef37b4c7b97a7258d1a"
-        },
-        {
-          "message": "Revert \"docs: link community study tool in bilingual READMEs and code guides\"",
-          "repo": "how-agentic",
-          "date": "2026-12-15",
-          "time": "2026-12-15T21:19:29+00:00",
-          "beijing_hour": 21,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/how-agentic/commit/204e33970eafd27d3947368c8c4eb60c896e9018"
-        },
-        {
-          "message": "docs: align community study tool links across bilingual READMEs and code guides",
-          "repo": "how-agentic",
-          "date": "2026-12-15",
-          "time": "2026-12-15T21:19:09+00:00",
-          "beijing_hour": 21,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/how-agentic/commit/40a07048902e8f0e42c3b0f7dfbfb04894471c9c"
-        },
-        {
-          "message": "docs: link community study tool in bilingual READMEs and code guides",
-          "repo": "how-agentic",
-          "date": "2026-12-15",
-          "time": "2026-12-15T21:13:01+00:00",
-          "beijing_hour": 21,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/how-agentic/commit/252d08ddb0c2713e995aed20b82ea260b3ca590b"
-        },
         {
           "message": "Merge pull request #962 from mercuryme/fix/chapter10-dotenv-loading",
           "repo": "hello-agents",
@@ -124,156 +63,73 @@
           "beijing_hour": 15,
           "is_night_owl": false,
           "url": "https://github.com/datawhalechina/hello-agents/commit/3afac3a3f3f285b7b5218001f4a37f3813d41d31"
-        }
-      ],
-      "active_days": 3,
-      "avg_commits_per_day": 9.666666666666666
-    },
-    "Liu567MAY": {
-      "total_commits": 1,
-      "repos": [
-        "how-agentic"
-      ],
-      "repo_commits": {
-        "how-agentic": 1
-      },
-      "repo_count": 1,
-      "daily_commits": {
-        "2026-12-15": 1
-      },
-      "beijing_hourly_distribution": {
-        "9": 1
-      },
-      "night_owl_commits": 0,
-      "night_owl_percentage": 0.0,
-      "commit_messages": [
-        {
-          "message": "docs: 补充第 1～4 章社区配套导读与交互演示入口",
-          "repo": "how-agentic",
-          "date": "2026-12-15",
-          "time": "2026-12-15T09:21:14+00:00",
-          "beijing_hour": 9,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/how-agentic/commit/0160f18ab25f8430f5a4c8564c364f3b68c0ee18"
-        }
-      ],
-      "active_days": 1,
-      "avg_commits_per_day": 1.0
-    },
-    "johnjim0816": {
-      "total_commits": 3,
-      "repos": [
-        "dive-into-embodied-ai"
-      ],
-      "repo_commits": {
-        "dive-into-embodied-ai": 3
-      },
-      "repo_count": 1,
-      "daily_commits": {
-        "2026-12-20": 1,
-        "2026-12-18": 1,
-        "2026-12-14": 1
-      },
-      "beijing_hourly_distribution": {
-        "18": 1,
-        "21": 1,
-        "8": 1
-      },
-      "night_owl_commits": 0,
-      "night_owl_percentage": 0.0,
-      "commit_messages": [
-        {
-          "message": "Merge pull request #31 from allenli178/master",
-          "repo": "dive-into-embodied-ai",
-          "date": "2026-12-20",
-          "time": "2026-12-20T18:21:15+00:00",
-          "beijing_hour": 18,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/dive-into-embodied-ai/commit/1dd30a052bf96117a8c9116c0d58d5f122bef224"
         },
         {
-          "message": "Merge pull request #30 from tryu-ai/codex/act-eval-optimizer-steps",
-          "repo": "dive-into-embodied-ai",
-          "date": "2026-12-18",
-          "time": "2026-12-18T21:45:56+00:00",
-          "beijing_hour": 21,
+          "message": "Merge pull request #978 from luckiest-draw/codex/daily-agent-20261019-110259-datawhalechina__hello-a",
+          "repo": "hello-agents",
+          "date": "2026-12-16",
+          "time": "2026-12-16T15:00:55+00:00",
+          "beijing_hour": 15,
           "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/dive-into-embodied-ai/commit/559760e32926bedcab4f2ac2667905b6fec2e635"
+          "url": "https://github.com/datawhalechina/hello-agents/commit/8f159c311c4ea3616ff19337ecbbde27fdce8491"
         },
         {
-          "message": "feat: unify Petoi Quaddle zero-to-one course across control, RL, VLA, Harness, and OpenCat",
-          "repo": "dive-into-embodied-ai",
-          "date": "2026-12-14",
-          "time": "2026-12-14T08:59:41+00:00",
-          "beijing_hour": 8,
+          "message": "docs(chapter11): 对齐 GRPO 公式与说明中的旧策略采样",
+          "repo": "hello-agents",
+          "date": "2026-12-16",
+          "time": "2026-12-16T14:54:40+00:00",
+          "beijing_hour": 14,
           "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/dive-into-embodied-ai/commit/6faea5bbdba3480bafbcc4e635748fed7d4aa4f3"
-        }
-      ],
-      "active_days": 3,
-      "avg_commits_per_day": 1.0
-    },
-    "allenli178": {
-      "total_commits": 1,
-      "repos": [
-        "dive-into-embodied-ai"
-      ],
-      "repo_commits": {
-        "dive-into-embodied-ai": 1
-      },
-      "repo_count": 1,
-      "daily_commits": {
-        "2026-12-19": 1
-      },
-      "beijing_hourly_distribution": {
-        "23": 1
-      },
-      "night_owl_commits": 1,
-      "night_owl_percentage": 100.0,
-      "commit_messages": [
+          "url": "https://github.com/datawhalechina/hello-agents/commit/bd09b14e494fd6e0b00381a371d99dc71824055d"
+        },
         {
-          "message": "fix(docs): correct sidebar navigation links",
-          "repo": "dive-into-embodied-ai",
-          "date": "2026-12-19",
-          "time": "2026-12-19T23:35:18+00:00",
-          "beijing_hour": 23,
-          "is_night_owl": true,
-          "url": "https://github.com/datawhalechina/dive-into-embodied-ai/commit/3d0ab6cfe3888544b928d239e055708eaabec00f"
-        }
-      ],
-      "active_days": 1,
-      "avg_commits_per_day": 1.0
-    },
-    "tryu-ai": {
-      "total_commits": 1,
-      "repos": [
-        "dive-into-embodied-ai"
-      ],
-      "repo_commits": {
-        "dive-into-embodied-ai": 1
-      },
-      "repo_count": 1,
-      "daily_commits": {
-        "2026-12-15": 1
-      },
-      "beijing_hourly_distribution": {
-        "18": 1
-      },
-      "night_owl_commits": 0,
-      "night_owl_percentage": 0.0,
-      "commit_messages": [
-        {
-          "message": "fix: 让 ACT 评测图和摘要使用指定的优化器步数",
-          "repo": "dive-into-embodied-ai",
-          "date": "2026-12-15",
-          "time": "2026-12-15T18:10:35+00:00",
-          "beijing_hour": 18,
+          "message": "docs(chapter13): 沿用原文，仅修正请求校验失败的状态码",
+          "repo": "hello-agents",
+          "date": "2026-12-16",
+          "time": "2026-12-16T14:54:39+00:00",
+          "beijing_hour": 14,
           "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/dive-into-embodied-ai/commit/5b0f9aaf1a41f337e76d2a628fd34f7ca8b73166"
+          "url": "https://github.com/datawhalechina/hello-agents/commit/7b8166a2140ee5254288ce8a921f604f3b8e2255"
+        },
+        {
+          "message": "Merge pull request #986 from ManTouCheer/main",
+          "repo": "hello-agents",
+          "date": "2026-12-16",
+          "time": "2026-12-16T14:42:19+00:00",
+          "beijing_hour": 14,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/hello-agents/commit/068ea16fbb3c9b26d910cc6366d359fa409f4635"
+        },
+        {
+          "message": "Merge pull request #970 from wyf027/fix/chapter4-react-termination",
+          "repo": "hello-agents",
+          "date": "2026-12-16",
+          "time": "2026-12-16T14:42:08+00:00",
+          "beijing_hour": 14,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/hello-agents/commit/29e8d5203f6c724f39d6c4796a9bf976c55381cf"
+        },
+        {
+          "message": "fix(chapter4): 在 ReAct 响应异常时提前返回，简化中英文示例",
+          "repo": "hello-agents",
+          "date": "2026-12-16",
+          "time": "2026-12-16T14:06:55+00:00",
+          "beijing_hour": 14,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/hello-agents/commit/becdfc33e3c73f4b670dfbffc8ac3d4f1ac00be1"
+        },
+        {
+          "message": "docs(chapter4): 同步修复英文版 Reflection 两处独立公式的显示",
+          "repo": "hello-agents",
+          "date": "2026-12-16",
+          "time": "2026-12-16T14:06:54+00:00",
+          "beijing_hour": 14,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/hello-agents/commit/5d1006f0bfd7a6a07df9c0e41346a4e731f4e328"
         }
       ],
-      "active_days": 1,
-      "avg_commits_per_day": 1.0
+      "active_days": 4,
+      "avg_commits_per_day": 7.5
     },
     "shengzhaowei": {
       "total_commits": 3,
@@ -355,21 +211,529 @@
       "active_days": 1,
       "avg_commits_per_day": 1.0
     },
-    "KMnO4-zx": {
-      "total_commits": 17,
+    "1iyouzhen": {
+      "total_commits": 7,
       "repos": [
-        "happy-llm"
+        "diy-llm",
+        "zero-to-sglang"
       ],
       "repo_commits": {
-        "happy-llm": 17
+        "zero-to-sglang": 1,
+        "diy-llm": 6
+      },
+      "repo_count": 2,
+      "daily_commits": {
+        "2026-12-16": 2,
+        "2026-12-21": 2,
+        "2026-12-20": 1,
+        "2026-12-17": 1,
+        "2026-12-15": 1
+      },
+      "beijing_hourly_distribution": {
+        "22": 1,
+        "8": 3,
+        "10": 1,
+        "16": 1,
+        "11": 1
+      },
+      "night_owl_commits": 1,
+      "night_owl_percentage": 14.3,
+      "commit_messages": [
+        {
+          "message": "修改partⅠ图片内容 (#151)",
+          "repo": "zero-to-sglang",
+          "date": "2026-12-16",
+          "time": "2026-12-16T22:33:05+00:00",
+          "beijing_hour": 22,
+          "is_night_owl": true,
+          "url": "https://github.com/datawhalechina/zero-to-sglang/commit/3a874f98472d40975556821caf2960921b5aa1e1"
+        },
+        {
+          "message": "fix(zh/chapter6): 修正第6章GPU与优化原则性错误、插图及Notebook代码 (#132)",
+          "repo": "diy-llm",
+          "date": "2026-12-21",
+          "time": "2026-12-21T08:55:19+00:00",
+          "beijing_hour": 8,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/diy-llm/commit/1ac0c1d5d9e86f8dd18802349e4faeb5d0f3b924"
+        },
+        {
+          "message": "fix(zh/chapter11): 修正第11章数据工程原则性错误及FastText/DSIR/过滤代码Bug (#139)",
+          "repo": "diy-llm",
+          "date": "2026-12-21",
+          "time": "2026-12-21T08:13:00+00:00",
+          "beijing_hour": 8,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/diy-llm/commit/374f75c9f93af2935084a7f3b29b7074b61db2f8"
+        },
+        {
+          "message": "docs(zh/ch5): 折叠代码示例，修正注意力与 MoE 路由说明及配套实现 (#145)",
+          "repo": "diy-llm",
+          "date": "2026-12-20",
+          "time": "2026-12-20T10:58:19+00:00",
+          "beijing_hour": 10,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/diy-llm/commit/c7a6e09e98f4c74029fb24a110e946770a4bfb3f"
+        },
+        {
+          "message": "Update 中文版本的文档 (#144)",
+          "repo": "diy-llm",
+          "date": "2026-12-17",
+          "time": "2026-12-17T16:07:05+00:00",
+          "beijing_hour": 16,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/diy-llm/commit/50f37b9904722559fd3f210eeaffa66a47141779"
+        },
+        {
+          "message": "fix(zh/chapter10): 修正第10章推理原则性错误、数学推导及示例代码Bug (#137)",
+          "repo": "diy-llm",
+          "date": "2026-12-16",
+          "time": "2026-12-16T08:58:06+00:00",
+          "beijing_hour": 8,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/diy-llm/commit/a01c8a46b8949bd788c1e0e496078e5c4e1dd0ce"
+        },
+        {
+          "message": "fix(zh/ch3): 修正第3章PyTorch与资源核算中的原则性错误并精简冗余表达 (#129)",
+          "repo": "diy-llm",
+          "date": "2026-12-15",
+          "time": "2026-12-15T11:49:32+00:00",
+          "beijing_hour": 11,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/diy-llm/commit/bd7fc0e3b75bbb1194ffd73fc5b0bf9088ed90dd"
+        }
+      ],
+      "active_days": 5,
+      "avg_commits_per_day": 1.4
+    },
+    "xuhu0115": {
+      "total_commits": 2,
+      "repos": [
+        "zero-to-sglang"
+      ],
+      "repo_commits": {
+        "zero-to-sglang": 2
       },
       "repo_count": 1,
       "daily_commits": {
-        "2026-12-15": 17
+        "2026-12-16": 2
+      },
+      "beijing_hourly_distribution": {
+        "17": 2
+      },
+      "night_owl_commits": 0,
+      "night_owl_percentage": 0.0,
+      "commit_messages": [
+        {
+          "message": "Merge pull request #149 from datawhalechina/hackathon-team-id-note",
+          "repo": "zero-to-sglang",
+          "date": "2026-12-16",
+          "time": "2026-12-16T17:23:06+00:00",
+          "beijing_hour": 17,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/zero-to-sglang/commit/584f59bc023dc8c6823fde1a847dd130c5c7f082"
+        },
+        {
+          "message": "hackathon: note that team_id is the team name on first mention",
+          "repo": "zero-to-sglang",
+          "date": "2026-12-16",
+          "time": "2026-12-16T17:05:43+00:00",
+          "beijing_hour": 17,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/zero-to-sglang/commit/bef94809ee2fb0629e73d01c2b0cce69b9f24df7"
+        }
+      ],
+      "active_days": 1,
+      "avg_commits_per_day": 2.0
+    },
+    "Ccyest": {
+      "total_commits": 2,
+      "repos": [
+        "zero-to-sglang"
+      ],
+      "repo_commits": {
+        "zero-to-sglang": 2
+      },
+      "repo_count": 1,
+      "daily_commits": {
+        "2026-12-16": 2
+      },
+      "beijing_hourly_distribution": {
+        "13": 2
+      },
+      "night_owl_commits": 0,
+      "night_owl_percentage": 0.0,
+      "commit_messages": [
+        {
+          "message": "Merge pull request #148 from datawhalechina/hackathon-track2-quant-instance",
+          "repo": "zero-to-sglang",
+          "date": "2026-12-16",
+          "time": "2026-12-16T13:53:21+00:00",
+          "beijing_hour": 13,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/zero-to-sglang/commit/187ff448d52a24b735c9cf4eb05017704f66a1e8"
+        },
+        {
+          "message": "hackathon: fix Track 2 to Qwen4-35B Q4 and add instance specs",
+          "repo": "zero-to-sglang",
+          "date": "2026-12-16",
+          "time": "2026-12-16T13:41:25+00:00",
+          "beijing_hour": 13,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/zero-to-sglang/commit/941a0572384bb20fe0a3e6615679b9b66187dd3b"
+        }
+      ],
+      "active_days": 1,
+      "avg_commits_per_day": 2.0
+    },
+    "johnjim0816": {
+      "total_commits": 3,
+      "repos": [
+        "dive-into-embodied-ai"
+      ],
+      "repo_commits": {
+        "dive-into-embodied-ai": 3
+      },
+      "repo_count": 1,
+      "daily_commits": {
+        "2026-12-21": 1,
+        "2026-12-20": 1,
+        "2026-12-18": 1
+      },
+      "beijing_hourly_distribution": {
+        "23": 1,
+        "18": 1,
+        "21": 1
+      },
+      "night_owl_commits": 1,
+      "night_owl_percentage": 33.3,
+      "commit_messages": [
+        {
+          "message": "Merge pull request #32 from allenli178/fix-mermaid-rendering",
+          "repo": "dive-into-embodied-ai",
+          "date": "2026-12-21",
+          "time": "2026-12-21T23:30:36+00:00",
+          "beijing_hour": 23,
+          "is_night_owl": true,
+          "url": "https://github.com/datawhalechina/dive-into-embodied-ai/commit/df781ec14dd9c94aad6feb3e51f2dd66f098d6e8"
+        },
+        {
+          "message": "Merge pull request #31 from allenli178/master",
+          "repo": "dive-into-embodied-ai",
+          "date": "2026-12-20",
+          "time": "2026-12-20T18:21:15+00:00",
+          "beijing_hour": 18,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/dive-into-embodied-ai/commit/1dd30a052bf96117a8c9116c0d58d5f122bef224"
+        },
+        {
+          "message": "Merge pull request #30 from tryu-ai/codex/act-eval-optimizer-steps",
+          "repo": "dive-into-embodied-ai",
+          "date": "2026-12-18",
+          "time": "2026-12-18T21:45:56+00:00",
+          "beijing_hour": 21,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/dive-into-embodied-ai/commit/559760e32926bedcab4f2ac2667905b6fec2e635"
+        }
+      ],
+      "active_days": 3,
+      "avg_commits_per_day": 1.0
+    },
+    "allenli178": {
+      "total_commits": 2,
+      "repos": [
+        "dive-into-embodied-ai"
+      ],
+      "repo_commits": {
+        "dive-into-embodied-ai": 2
+      },
+      "repo_count": 1,
+      "daily_commits": {
+        "2026-12-21": 1,
+        "2026-12-19": 1
+      },
+      "beijing_hourly_distribution": {
+        "21": 1,
+        "23": 1
+      },
+      "night_owl_commits": 1,
+      "night_owl_percentage": 50.0,
+      "commit_messages": [
+        {
+          "message": "📚 docs(vla): 修复流程图 Mermaid 渲染",
+          "repo": "dive-into-embodied-ai",
+          "date": "2026-12-21",
+          "time": "2026-12-21T21:54:09+00:00",
+          "beijing_hour": 21,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/dive-into-embodied-ai/commit/3bbdcc0a35fd33e70ad7b7f9c2129bf8df57e15f"
+        },
+        {
+          "message": "fix(docs): correct sidebar navigation links",
+          "repo": "dive-into-embodied-ai",
+          "date": "2026-12-19",
+          "time": "2026-12-19T23:35:18+00:00",
+          "beijing_hour": 23,
+          "is_night_owl": true,
+          "url": "https://github.com/datawhalechina/dive-into-embodied-ai/commit/3d0ab6cfe3888544b928d239e055708eaabec00f"
+        }
+      ],
+      "active_days": 2,
+      "avg_commits_per_day": 1.0
+    },
+    "tryu-ai": {
+      "total_commits": 1,
+      "repos": [
+        "dive-into-embodied-ai"
+      ],
+      "repo_commits": {
+        "dive-into-embodied-ai": 1
+      },
+      "repo_count": 1,
+      "daily_commits": {
+        "2026-12-15": 1
+      },
+      "beijing_hourly_distribution": {
+        "18": 1
+      },
+      "night_owl_commits": 0,
+      "night_owl_percentage": 0.0,
+      "commit_messages": [
+        {
+          "message": "fix: 让 ACT 评测图和摘要使用指定的优化器步数",
+          "repo": "dive-into-embodied-ai",
+          "date": "2026-12-15",
+          "time": "2026-12-15T18:10:35+00:00",
+          "beijing_hour": 18,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/dive-into-embodied-ai/commit/5b0f9aaf1a41f337e76d2a628fd34f7ca8b73166"
+        }
+      ],
+      "active_days": 1,
+      "avg_commits_per_day": 1.0
+    },
+    "bokang-ugent": {
+      "total_commits": 10,
+      "repos": [
+        "agentic-robotics"
+      ],
+      "repo_commits": {
+        "agentic-robotics": 10
+      },
+      "repo_count": 1,
+      "daily_commits": {
+        "2026-12-21": 3,
+        "2026-12-19": 2,
+        "2026-12-18": 3,
+        "2026-12-17": 1,
+        "2026-12-15": 1
+      },
+      "beijing_hourly_distribution": {
+        "5": 2,
+        "16": 2,
+        "4": 1,
+        "3": 1,
+        "6": 2,
+        "14": 1,
+        "13": 1
+      },
+      "night_owl_commits": 4,
+      "night_owl_percentage": 40.0,
+      "commit_messages": [
+        {
+          "message": "docs(simulation): publish R1-7A lab 5 memory",
+          "repo": "agentic-robotics",
+          "date": "2026-12-21",
+          "time": "2026-12-22T05:28:03+00:00",
+          "beijing_hour": 5,
+          "is_night_owl": true,
+          "url": "https://github.com/datawhalechina/agentic-robotics/commit/2790ecdcac009bdcc1e803383cfd9a464009df1f"
+        },
+        {
+          "message": "docs(readme): update R1-7A showcase demo and copy",
+          "repo": "agentic-robotics",
+          "date": "2026-12-21",
+          "time": "2026-12-21T16:14:57+00:00",
+          "beijing_hour": 16,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/agentic-robotics/commit/f091d6665e83bda5b76916173329691ca5ea5515"
+        },
+        {
+          "message": "docs(simulation): publish R1-7A lab 4 monitoring and recovery",
+          "repo": "agentic-robotics",
+          "date": "2026-12-21",
+          "time": "2026-12-21T16:04:06+00:00",
+          "beijing_hour": 16,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/agentic-robotics/commit/1ded56f11b289d5d055a3c3148ae6d7ba9edd08e"
+        },
+        {
+          "message": "chore(simulation): move R1-7A notebooks into experiments/r17a",
+          "repo": "agentic-robotics",
+          "date": "2026-12-19",
+          "time": "2026-12-20T04:14:45+00:00",
+          "beijing_hour": 4,
+          "is_night_owl": true,
+          "url": "https://github.com/datawhalechina/agentic-robotics/commit/477bf3495dfc8abd6f2c2755ed94bb2fe68cb9b4"
+        },
+        {
+          "message": "docs(simulation): publish R1-7A lab 3 and notebook-driven labs 1-3",
+          "repo": "agentic-robotics",
+          "date": "2026-12-19",
+          "time": "2026-12-20T03:52:16+00:00",
+          "beijing_hour": 3,
+          "is_night_owl": true,
+          "url": "https://github.com/datawhalechina/agentic-robotics/commit/f23ae0d676e12c8050767dab9ef55987bbe5e1ad"
+        },
+        {
+          "message": "docs(simulation): illustrate R1-7A lab 1 and clarify marker rotation",
+          "repo": "agentic-robotics",
+          "date": "2026-12-18",
+          "time": "2026-12-19T06:28:40+00:00",
+          "beijing_hour": 6,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/agentic-robotics/commit/48a714c5477bcf140d36e8e49c8e9803aa19ec90"
+        },
+        {
+          "message": "docs(simulation): publish R1-7A lab 2 and update course navigation",
+          "repo": "agentic-robotics",
+          "date": "2026-12-18",
+          "time": "2026-12-19T05:53:25+00:00",
+          "beijing_hour": 5,
+          "is_night_owl": true,
+          "url": "https://github.com/datawhalechina/agentic-robotics/commit/640ed0ef3cab9ad25ba147f21fb62ddc10d19316"
+        },
+        {
+          "message": "chore(simulation): enforce the 1 MB teaching media limit",
+          "repo": "agentic-robotics",
+          "date": "2026-12-18",
+          "time": "2026-12-18T14:19:14+00:00",
+          "beijing_hour": 14,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/agentic-robotics/commit/415bcc2fb0fbc2c29d11648df48bcd629c0f6d3f"
+        },
+        {
+          "message": "docs(simulation): publish R1-7A lab 1 and update bilingual course navigation",
+          "repo": "agentic-robotics",
+          "date": "2026-12-17",
+          "time": "2026-12-18T06:57:58+00:00",
+          "beijing_hour": 6,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/agentic-robotics/commit/fb13989b4122f5a7a9de191d5eff01ed7fbf9b7d"
+        },
+        {
+          "message": "docs: clarify robot-use agents in chapter 1",
+          "repo": "agentic-robotics",
+          "date": "2026-12-15",
+          "time": "2026-12-15T13:25:07+00:00",
+          "beijing_hour": 13,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/agentic-robotics/commit/1cf1d04778b20f7795a38d153364fe100b33ae59"
+        }
+      ],
+      "active_days": 5,
+      "avg_commits_per_day": 2.0
+    },
+    "Ethan-Chen-plus": {
+      "total_commits": 3,
+      "repos": [
+        "every-embodied"
+      ],
+      "repo_commits": {
+        "every-embodied": 3
+      },
+      "repo_count": 1,
+      "daily_commits": {
+        "2026-12-15": 3
+      },
+      "beijing_hourly_distribution": {
+        "19": 2,
+        "16": 1
+      },
+      "night_owl_commits": 0,
+      "night_owl_percentage": 0.0,
+      "commit_messages": [
+        {
+          "message": "docs(microduck-jumper): align 21-day schedule with Cohort 87 Feishu dates (Dec 14 - Jan 4) and add d",
+          "repo": "every-embodied",
+          "date": "2026-12-15",
+          "time": "2026-12-15T19:14:43+00:00",
+          "beijing_hour": 19,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/every-embodied/commit/692ccedbead3ff365987469bff1a56916df6e852"
+        },
+        {
+          "message": "docs(microduck): add direct tutorial and Notebook links to 21-day schedule, 8-day plan, and index ta",
+          "repo": "every-embodied",
+          "date": "2026-12-15",
+          "time": "2026-12-15T19:03:49+00:00",
+          "beijing_hour": 19,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/every-embodied/commit/3ac4684405316bca284f2cc89092a94301bfa65c"
+        },
+        {
+          "message": "docs(vla): add 4K real AIRBOT P7 close-up sequences, Xuan ink progression, and hardware setup figure",
+          "repo": "every-embodied",
+          "date": "2026-12-15",
+          "time": "2026-12-15T16:03:44+00:00",
+          "beijing_hour": 16,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/every-embodied/commit/3a3ecbb13d9bb90bb62cdafdb192aed9ee7e7bce"
+        }
+      ],
+      "active_days": 1,
+      "avg_commits_per_day": 3.0
+    },
+    "FenjuFu": {
+      "total_commits": 1,
+      "repos": [
+        "easy-vibe"
+      ],
+      "repo_commits": {
+        "easy-vibe": 1
+      },
+      "repo_count": 1,
+      "daily_commits": {
+        "2026-12-17": 1
+      },
+      "beijing_hourly_distribution": {
+        "11": 1
+      },
+      "night_owl_commits": 0,
+      "night_owl_percentage": 0.0,
+      "commit_messages": [
+        {
+          "message": "docs: clarify first-day Copilot adoption in the Chinese introduction (#161)",
+          "repo": "easy-vibe",
+          "date": "2026-12-17",
+          "time": "2026-12-17T11:20:59+00:00",
+          "beijing_hour": 11,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/easy-vibe/commit/87079ea7db451637b16c2b3619c29cd560a62644"
+        }
+      ],
+      "active_days": 1,
+      "avg_commits_per_day": 1.0
+    },
+    "KMnO4-zx": {
+      "total_commits": 18,
+      "repos": [
+        "happy-llm",
+        "agentic-rl-lab"
+      ],
+      "repo_commits": {
+        "happy-llm": 17,
+        "agentic-rl-lab": 1
+      },
+      "repo_count": 2,
+      "daily_commits": {
+        "2026-12-15": 17,
+        "2026-12-21": 1
       },
       "beijing_hourly_distribution": {
         "12": 1,
-        "11": 16
+        "11": 16,
+        "21": 1
       },
       "night_owl_commits": 0,
       "night_owl_percentage": 0.0,
@@ -465,8 +829,8 @@
           "url": "https://github.com/datawhalechina/happy-llm/commit/6f0e212782fc87a44a3ad57df103247cefccb2ec"
         }
       ],
-      "active_days": 1,
-      "avg_commits_per_day": 17.0
+      "active_days": 2,
+      "avg_commits_per_day": 9.0
     },
     "TheDadda": {
       "total_commits": 2,
@@ -969,551 +1333,130 @@
       "active_days": 1,
       "avg_commits_per_day": 1.0
     },
-    "FenjuFu": {
-      "total_commits": 1,
-      "repos": [
-        "easy-vibe"
-      ],
-      "repo_commits": {
-        "easy-vibe": 1
-      },
-      "repo_count": 1,
-      "daily_commits": {
-        "2026-12-17": 1
-      },
-      "beijing_hourly_distribution": {
-        "11": 1
-      },
-      "night_owl_commits": 0,
-      "night_owl_percentage": 0.0,
-      "commit_messages": [
-        {
-          "message": "docs: clarify first-day Copilot adoption in the Chinese introduction (#161)",
-          "repo": "easy-vibe",
-          "date": "2026-12-17",
-          "time": "2026-12-17T11:20:59+00:00",
-          "beijing_hour": 11,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/easy-vibe/commit/87079ea7db451637b16c2b3619c29cd560a62644"
-        }
-      ],
-      "active_days": 1,
-      "avg_commits_per_day": 1.0
-    },
-    "1iyouzhen": {
+    "itcharge": {
       "total_commits": 8,
       "repos": [
-        "zero-to-sglang",
-        "diy-llm"
+        "docker-notes"
       ],
       "repo_commits": {
-        "zero-to-sglang": 1,
-        "diy-llm": 7
+        "docker-notes": 8
       },
-      "repo_count": 2,
+      "repo_count": 1,
       "daily_commits": {
-        "2026-12-16": 2,
-        "2026-12-21": 1,
-        "2026-12-20": 1,
-        "2026-12-17": 1,
-        "2026-12-15": 1,
-        "2026-12-14": 2
+        "2026-12-21": 8
       },
       "beijing_hourly_distribution": {
-        "22": 1,
-        "8": 2,
-        "10": 1,
-        "16": 1,
-        "11": 1,
-        "15": 2
+        "1": 8
       },
-      "night_owl_commits": 1,
-      "night_owl_percentage": 12.5,
+      "night_owl_commits": 8,
+      "night_owl_percentage": 100.0,
       "commit_messages": [
         {
-          "message": "修改partⅠ图片内容 (#151)",
-          "repo": "zero-to-sglang",
-          "date": "2026-12-16",
-          "time": "2026-12-16T22:33:05+00:00",
-          "beijing_hour": 22,
-          "is_night_owl": true,
-          "url": "https://github.com/datawhalechina/zero-to-sglang/commit/3a874f98472d40975556821caf2960921b5aa1e1"
-        },
-        {
-          "message": "fix(zh/chapter11): 修正第11章数据工程原则性错误及FastText/DSIR/过滤代码Bug (#139)",
-          "repo": "diy-llm",
+          "message": "更新链接引用格式",
+          "repo": "docker-notes",
           "date": "2026-12-21",
-          "time": "2026-12-21T08:13:00+00:00",
-          "beijing_hour": 8,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/diy-llm/commit/374f75c9f93af2935084a7f3b29b7074b61db2f8"
-        },
-        {
-          "message": "docs(zh/ch5): 折叠代码示例，修正注意力与 MoE 路由说明及配套实现 (#145)",
-          "repo": "diy-llm",
-          "date": "2026-12-20",
-          "time": "2026-12-20T10:58:19+00:00",
-          "beijing_hour": 10,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/diy-llm/commit/c7a6e09e98f4c74029fb24a110e946770a4bfb3f"
-        },
-        {
-          "message": "Update 中文版本的文档 (#144)",
-          "repo": "diy-llm",
-          "date": "2026-12-17",
-          "time": "2026-12-17T16:07:05+00:00",
-          "beijing_hour": 16,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/diy-llm/commit/50f37b9904722559fd3f210eeaffa66a47141779"
-        },
-        {
-          "message": "fix(zh/chapter10): 修正第10章推理原则性错误、数学推导及示例代码Bug (#137)",
-          "repo": "diy-llm",
-          "date": "2026-12-16",
-          "time": "2026-12-16T08:58:06+00:00",
-          "beijing_hour": 8,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/diy-llm/commit/a01c8a46b8949bd788c1e0e496078e5c4e1dd0ce"
-        },
-        {
-          "message": "fix(zh/ch3): 修正第3章PyTorch与资源核算中的原则性错误并精简冗余表达 (#129)",
-          "repo": "diy-llm",
-          "date": "2026-12-15",
-          "time": "2026-12-15T11:49:32+00:00",
-          "beijing_hour": 11,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/diy-llm/commit/bd7fc0e3b75bbb1194ffd73fc5b0bf9088ed90dd"
-        },
-        {
-          "message": "feat(vitepress): 构建时自动折叠中英文文档代码块并支持打印自动展开 (#141)",
-          "repo": "diy-llm",
-          "date": "2026-12-14",
-          "time": "2026-12-14T15:11:38+00:00",
-          "beijing_hour": 15,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/diy-llm/commit/95d8c2c605c78e20b89347233cc627f6092df704"
-        },
-        {
-          "message": "fix(zh/ch4): 修正第4章语言模型架构与训练细节中的原则性错误并精简冗余表达 (#130)",
-          "repo": "diy-llm",
-          "date": "2026-12-14",
-          "time": "2026-12-14T15:10:23+00:00",
-          "beijing_hour": 15,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/diy-llm/commit/66b730cd5d310bc044e4a481f2fe382f0cef27d1"
-        }
-      ],
-      "active_days": 6,
-      "avg_commits_per_day": 1.3333333333333333
-    },
-    "xuhu0115": {
-      "total_commits": 2,
-      "repos": [
-        "zero-to-sglang"
-      ],
-      "repo_commits": {
-        "zero-to-sglang": 2
-      },
-      "repo_count": 1,
-      "daily_commits": {
-        "2026-12-16": 2
-      },
-      "beijing_hourly_distribution": {
-        "17": 2
-      },
-      "night_owl_commits": 0,
-      "night_owl_percentage": 0.0,
-      "commit_messages": [
-        {
-          "message": "Merge pull request #149 from datawhalechina/hackathon-team-id-note",
-          "repo": "zero-to-sglang",
-          "date": "2026-12-16",
-          "time": "2026-12-16T17:23:06+00:00",
-          "beijing_hour": 17,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/zero-to-sglang/commit/584f59bc023dc8c6823fde1a847dd130c5c7f082"
-        },
-        {
-          "message": "hackathon: note that team_id is the team name on first mention",
-          "repo": "zero-to-sglang",
-          "date": "2026-12-16",
-          "time": "2026-12-16T17:05:43+00:00",
-          "beijing_hour": 17,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/zero-to-sglang/commit/bef94809ee2fb0629e73d01c2b0cce69b9f24df7"
-        }
-      ],
-      "active_days": 1,
-      "avg_commits_per_day": 2.0
-    },
-    "Ccyest": {
-      "total_commits": 2,
-      "repos": [
-        "zero-to-sglang"
-      ],
-      "repo_commits": {
-        "zero-to-sglang": 2
-      },
-      "repo_count": 1,
-      "daily_commits": {
-        "2026-12-16": 2
-      },
-      "beijing_hourly_distribution": {
-        "13": 2
-      },
-      "night_owl_commits": 0,
-      "night_owl_percentage": 0.0,
-      "commit_messages": [
-        {
-          "message": "Merge pull request #148 from datawhalechina/hackathon-track2-quant-instance",
-          "repo": "zero-to-sglang",
-          "date": "2026-12-16",
-          "time": "2026-12-16T13:53:21+00:00",
-          "beijing_hour": 13,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/zero-to-sglang/commit/187ff448d52a24b735c9cf4eb05017704f66a1e8"
-        },
-        {
-          "message": "hackathon: fix Track 2 to Qwen4-35B Q4 and add instance specs",
-          "repo": "zero-to-sglang",
-          "date": "2026-12-16",
-          "time": "2026-12-16T13:41:25+00:00",
-          "beijing_hour": 13,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/zero-to-sglang/commit/941a0572384bb20fe0a3e6615679b9b66187dd3b"
-        }
-      ],
-      "active_days": 1,
-      "avg_commits_per_day": 2.0
-    },
-    "muxiaoxiong": {
-      "total_commits": 3,
-      "repos": [
-        "mini-workbuddy"
-      ],
-      "repo_commits": {
-        "mini-workbuddy": 3
-      },
-      "repo_count": 1,
-      "daily_commits": {
-        "2026-12-16": 2,
-        "2026-12-15": 1
-      },
-      "beijing_hourly_distribution": {
-        "16": 1,
-        "15": 1,
-        "17": 1
-      },
-      "night_owl_commits": 0,
-      "night_owl_percentage": 0.0,
-      "commit_messages": [
-        {
-          "message": "Merge pull request #29 from jiangxiaoxin/main",
-          "repo": "mini-workbuddy",
-          "date": "2026-12-16",
-          "time": "2026-12-16T16:04:00+00:00",
-          "beijing_hour": 16,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/mini-workbuddy/commit/28c756637f2e853dc34c34eebf841e61899d82c3"
-        },
-        {
-          "message": "优化12-14章的描述",
-          "repo": "mini-workbuddy",
-          "date": "2026-12-16",
-          "time": "2026-12-16T15:48:36+00:00",
-          "beijing_hour": 15,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/mini-workbuddy/commit/f80cd4180605a1896442a773dbe796c807fa98ab"
-        },
-        {
-          "message": "优化第11章的表述",
-          "repo": "mini-workbuddy",
-          "date": "2026-12-15",
-          "time": "2026-12-15T17:20:35+00:00",
-          "beijing_hour": 17,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/mini-workbuddy/commit/71e83b27910d3f056eecf6ae418bde64ec93f17e"
-        }
-      ],
-      "active_days": 2,
-      "avg_commits_per_day": 1.5
-    },
-    "Ethan-Chen-plus": {
-      "total_commits": 4,
-      "repos": [
-        "every-embodied"
-      ],
-      "repo_commits": {
-        "every-embodied": 4
-      },
-      "repo_count": 1,
-      "daily_commits": {
-        "2026-12-15": 3,
-        "2026-12-14": 1
-      },
-      "beijing_hourly_distribution": {
-        "19": 2,
-        "16": 1,
-        "20": 1
-      },
-      "night_owl_commits": 0,
-      "night_owl_percentage": 0.0,
-      "commit_messages": [
-        {
-          "message": "docs(microduck-jumper): align 21-day schedule with Cohort 87 Feishu dates (Dec 14 - Jan 4) and add d",
-          "repo": "every-embodied",
-          "date": "2026-12-15",
-          "time": "2026-12-15T19:14:43+00:00",
-          "beijing_hour": 19,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/every-embodied/commit/692ccedbead3ff365987469bff1a56916df6e852"
-        },
-        {
-          "message": "docs(microduck): add direct tutorial and Notebook links to 21-day schedule, 8-day plan, and index ta",
-          "repo": "every-embodied",
-          "date": "2026-12-15",
-          "time": "2026-12-15T19:03:49+00:00",
-          "beijing_hour": 19,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/every-embodied/commit/3ac4684405316bca284f2cc89092a94301bfa65c"
-        },
-        {
-          "message": "docs(vla): add 4K real AIRBOT P7 close-up sequences, Xuan ink progression, and hardware setup figure",
-          "repo": "every-embodied",
-          "date": "2026-12-15",
-          "time": "2026-12-15T16:03:44+00:00",
-          "beijing_hour": 16,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/every-embodied/commit/3a3ecbb13d9bb90bb62cdafdb192aed9ee7e7bce"
-        },
-        {
-          "message": "docs(vla): add 1:1 large-landscape 5-scale stroke pipeline architecture diagram and breakdown",
-          "repo": "every-embodied",
-          "date": "2026-12-14",
-          "time": "2026-12-14T20:13:55+00:00",
-          "beijing_hour": 20,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/every-embodied/commit/1067697034d3b947fc03d679b189440ad85da330"
-        }
-      ],
-      "active_days": 2,
-      "avg_commits_per_day": 2.0
-    },
-    "Bald0Wang": {
-      "total_commits": 1,
-      "repos": [
-        "jev-cookbook"
-      ],
-      "repo_commits": {
-        "jev-cookbook": 1
-      },
-      "repo_count": 1,
-      "daily_commits": {
-        "2026-12-17": 1
-      },
-      "beijing_hourly_distribution": {
-        "14": 1
-      },
-      "night_owl_commits": 0,
-      "night_owl_percentage": 0.0,
-      "commit_messages": [
-        {
-          "message": "前六章更新：分离默认在线版与 offline/ 离线模拟版并重建站点",
-          "repo": "jev-cookbook",
-          "date": "2026-12-17",
-          "time": "2026-12-17T14:56:32+00:00",
-          "beijing_hour": 14,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/jev-cookbook/commit/46f8bad01711b47d7e767bddd1b9ca5c60c643c8"
-        }
-      ],
-      "active_days": 1,
-      "avg_commits_per_day": 1.0
-    },
-    "zixi-reasoning": {
-      "total_commits": 2,
-      "repos": [
-        "reasoning-kingdom"
-      ],
-      "repo_commits": {
-        "reasoning-kingdom": 2
-      },
-      "repo_count": 1,
-      "daily_commits": {
-        "2026-12-14": 2
-      },
-      "beijing_hourly_distribution": {
-        "16": 2
-      },
-      "night_owl_commits": 0,
-      "night_owl_percentage": 0.0,
-      "commit_messages": [
-        {
-          "message": "推理王国双语站保留钴蓝标题，正文和首页简介改用印刷黑",
-          "repo": "reasoning-kingdom",
-          "date": "2026-12-14",
-          "time": "2026-12-14T16:49:22+00:00",
-          "beijing_hour": 16,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/reasoning-kingdom/commit/63eb2d650479bc2bfb07c6a8f434e74c78bd3eef"
-        },
-        {
-          "message": "重排推理王国双语站，首页与 README 共用 Study 02 钴蓝群像",
-          "repo": "reasoning-kingdom",
-          "date": "2026-12-14",
-          "time": "2026-12-14T16:42:21+00:00",
-          "beijing_hour": 16,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/reasoning-kingdom/commit/34edd107c72e81ce53bf7889e80ecac81f6f3b1b"
-        }
-      ],
-      "active_days": 1,
-      "avg_commits_per_day": 2.0
-    },
-    "bokang-ugent": {
-      "total_commits": 7,
-      "repos": [
-        "agentic-robotics"
-      ],
-      "repo_commits": {
-        "agentic-robotics": 7
-      },
-      "repo_count": 1,
-      "daily_commits": {
-        "2026-12-19": 2,
-        "2026-12-18": 3,
-        "2026-12-17": 1,
-        "2026-12-15": 1
-      },
-      "beijing_hourly_distribution": {
-        "4": 1,
-        "3": 1,
-        "6": 2,
-        "5": 1,
-        "14": 1,
-        "13": 1
-      },
-      "night_owl_commits": 3,
-      "night_owl_percentage": 42.9,
-      "commit_messages": [
-        {
-          "message": "chore(simulation): move R1-7A notebooks into experiments/r17a",
-          "repo": "agentic-robotics",
-          "date": "2026-12-19",
-          "time": "2026-12-20T04:14:45+00:00",
-          "beijing_hour": 4,
+          "time": "2026-12-22T01:54:32+00:00",
+          "beijing_hour": 1,
           "is_night_owl": true,
-          "url": "https://github.com/datawhalechina/agentic-robotics/commit/477bf3495dfc8abd6f2c2755ed94bb2fe68cb9b4"
+          "url": "https://github.com/datawhalechina/docker-notes/commit/258d7a26f0dfdc49f5fb9fc04ff9983f74bbbae2"
         },
         {
-          "message": "docs(simulation): publish R1-7A lab 3 and notebook-driven labs 1-3",
-          "repo": "agentic-robotics",
-          "date": "2026-12-19",
-          "time": "2026-12-20T03:52:16+00:00",
-          "beijing_hour": 3,
+          "message": "README 章节状态改用 emoji",
+          "repo": "docker-notes",
+          "date": "2026-12-21",
+          "time": "2026-12-22T01:52:36+00:00",
+          "beijing_hour": 1,
           "is_night_owl": true,
-          "url": "https://github.com/datawhalechina/agentic-robotics/commit/f23ae0d676e12c8050767dab9ef55987bbe5e1ad"
+          "url": "https://github.com/datawhalechina/docker-notes/commit/4b6fd7e9b28ce8e2208469cc1907839e2ff08b2c"
         },
         {
-          "message": "docs(simulation): illustrate R1-7A lab 1 and clarify marker rotation",
-          "repo": "agentic-robotics",
-          "date": "2026-12-18",
-          "time": "2026-12-19T06:28:40+00:00",
-          "beijing_hour": 6,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/agentic-robotics/commit/48a714c5477bcf140d36e8e49c8e9803aa19ec90"
-        },
-        {
-          "message": "docs(simulation): publish R1-7A lab 2 and update course navigation",
-          "repo": "agentic-robotics",
-          "date": "2026-12-18",
-          "time": "2026-12-19T05:53:25+00:00",
-          "beijing_hour": 5,
+          "message": "README 章节目录改为三列表格",
+          "repo": "docker-notes",
+          "date": "2026-12-21",
+          "time": "2026-12-22T01:51:53+00:00",
+          "beijing_hour": 1,
           "is_night_owl": true,
-          "url": "https://github.com/datawhalechina/agentic-robotics/commit/640ed0ef3cab9ad25ba147f21fb62ddc10d19316"
+          "url": "https://github.com/datawhalechina/docker-notes/commit/c2c32d79941996b350d74e3d026cc82782f83bea"
         },
         {
-          "message": "chore(simulation): enforce the 1 MB teaching media limit",
-          "repo": "agentic-robotics",
-          "date": "2026-12-18",
-          "time": "2026-12-18T14:19:14+00:00",
-          "beijing_hour": 14,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/agentic-robotics/commit/415bcc2fb0fbc2c29d11648df48bcd629c0f6d3f"
+          "message": "新增附录总览页，README 目录合并附录条目",
+          "repo": "docker-notes",
+          "date": "2026-12-21",
+          "time": "2026-12-22T01:49:52+00:00",
+          "beijing_hour": 1,
+          "is_night_owl": true,
+          "url": "https://github.com/datawhalechina/docker-notes/commit/acf4a97978c2af5830a38b50edaa06fce8e4dcff"
         },
         {
-          "message": "docs(simulation): publish R1-7A lab 1 and update bilingual course navigation",
-          "repo": "agentic-robotics",
-          "date": "2026-12-17",
-          "time": "2026-12-18T06:57:58+00:00",
-          "beijing_hour": 6,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/agentic-robotics/commit/fb13989b4122f5a7a9de191d5eff01ed7fbf9b7d"
+          "message": "README 章节目录只保留大章节",
+          "repo": "docker-notes",
+          "date": "2026-12-21",
+          "time": "2026-12-22T01:48:40+00:00",
+          "beijing_hour": 1,
+          "is_night_owl": true,
+          "url": "https://github.com/datawhalechina/docker-notes/commit/cb374936bb8f654f0f23289ad8becb066de09875"
         },
         {
-          "message": "docs: clarify robot-use agents in chapter 1",
-          "repo": "agentic-robotics",
-          "date": "2026-12-15",
-          "time": "2026-12-15T13:25:07+00:00",
-          "beijing_hour": 13,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/agentic-robotics/commit/1cf1d04778b20f7795a38d153364fe100b33ae59"
-        }
-      ],
-      "active_days": 4,
-      "avg_commits_per_day": 1.75
-    },
-    "1985312383": {
-      "total_commits": 1,
-      "repos": [
-        "torch-rechub"
-      ],
-      "repo_commits": {
-        "torch-rechub": 1
-      },
-      "repo_count": 1,
-      "daily_commits": {
-        "2026-12-15": 1
-      },
-      "beijing_hourly_distribution": {
-        "9": 1
-      },
-      "night_owl_commits": 0,
-      "night_owl_percentage": 0.0,
-      "commit_messages": [
+          "message": "升级 Pages 部署工作流的 Action 版本",
+          "repo": "docker-notes",
+          "date": "2026-12-21",
+          "time": "2026-12-22T01:43:22+00:00",
+          "beijing_hour": 1,
+          "is_night_owl": true,
+          "url": "https://github.com/datawhalechina/docker-notes/commit/2707b93a2f95009f00c1b4ab1e51805ec003a84f"
+        },
         {
-          "message": "Merge pull request #305 from datawhalechina/dependabot/pip/faiss-cpu-1.16.1",
-          "repo": "torch-rechub",
-          "date": "2026-12-15",
-          "time": "2026-12-15T09:19:13+00:00",
-          "beijing_hour": 9,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/torch-rechub/commit/2803f7d519d29d85b3676f746a8c3f2bebf2dd26"
+          "message": "迁移站点到 VitePress 并优化首页",
+          "repo": "docker-notes",
+          "date": "2026-12-21",
+          "time": "2026-12-22T01:39:49+00:00",
+          "beijing_hour": 1,
+          "is_night_owl": true,
+          "url": "https://github.com/datawhalechina/docker-notes/commit/33ad22b5d487781585a42c79feb4f30bb71c5222"
+        },
+        {
+          "message": "重写教程正文并补齐手绘配图",
+          "repo": "docker-notes",
+          "date": "2026-12-21",
+          "time": "2026-12-22T01:14:04+00:00",
+          "beijing_hour": 1,
+          "is_night_owl": true,
+          "url": "https://github.com/datawhalechina/docker-notes/commit/6317b3d5a1bc9b2eba2d9d67a4cb5f817137cb2d"
         }
       ],
       "active_days": 1,
-      "avg_commits_per_day": 1.0
+      "avg_commits_per_day": 8.0
     },
     "lynnyulinlin-debug": {
-      "total_commits": 7,
+      "total_commits": 8,
       "repos": [
         "hugging-infra"
       ],
       "repo_commits": {
-        "hugging-infra": 7
+        "hugging-infra": 8
       },
       "repo_count": 1,
       "daily_commits": {
+        "2026-12-21": 1,
         "2026-12-17": 7
       },
       "beijing_hourly_distribution": {
-        "23": 1,
+        "23": 2,
         "18": 2,
         "16": 4
       },
-      "night_owl_commits": 1,
-      "night_owl_percentage": 14.3,
+      "night_owl_commits": 2,
+      "night_owl_percentage": 25.0,
       "commit_messages": [
+        {
+          "message": "Merge pull request #375 from lujunlin-cn/codex/qwen3-part05-compliance",
+          "repo": "hugging-infra",
+          "date": "2026-12-21",
+          "time": "2026-12-21T23:00:06+00:00",
+          "beijing_hour": 23,
+          "is_night_owl": true,
+          "url": "https://github.com/datawhalechina/hugging-infra/commit/ff34e1e9710f5c4953ef95a89e644fff4e910894"
+        },
         {
           "message": "fix(docs): add missing X01 open-practice mirrors",
           "repo": "hugging-infra",
@@ -1578,8 +1521,61 @@
           "url": "https://github.com/datawhalechina/hugging-infra/commit/fa1144b4dc3e75ad41110b69394da6067ed3721a"
         }
       ],
-      "active_days": 1,
-      "avg_commits_per_day": 7.0
+      "active_days": 2,
+      "avg_commits_per_day": 4.0
+    },
+    "lujunlin-cn": {
+      "total_commits": 3,
+      "repos": [
+        "agentic-rl-lab",
+        "hugging-infra"
+      ],
+      "repo_commits": {
+        "hugging-infra": 2,
+        "agentic-rl-lab": 1
+      },
+      "repo_count": 2,
+      "daily_commits": {
+        "2026-12-18": 2,
+        "2026-12-21": 1
+      },
+      "beijing_hourly_distribution": {
+        "11": 2,
+        "21": 1
+      },
+      "night_owl_commits": 0,
+      "night_owl_percentage": 0.0,
+      "commit_messages": [
+        {
+          "message": "fix(part05): add X01 documentation mirrors",
+          "repo": "hugging-infra",
+          "date": "2026-12-18",
+          "time": "2026-12-18T11:50:05+00:00",
+          "beijing_hour": 11,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/hugging-infra/commit/0d48a42dc9bb2b251b1119d516cadb847931db22"
+        },
+        {
+          "message": "feat(part05): add CUDA and Ascend Qwen3 post-training practices",
+          "repo": "hugging-infra",
+          "date": "2026-12-18",
+          "time": "2026-12-18T11:31:23+00:00",
+          "beijing_hour": 11,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/hugging-infra/commit/c0bb9258ecda02ad0a7982466798c0f241498aa8"
+        },
+        {
+          "message": "feat(score-centering): 新增 Score Centering 复现章节 (#81)",
+          "repo": "agentic-rl-lab",
+          "date": "2026-12-21",
+          "time": "2026-12-21T21:04:13+00:00",
+          "beijing_hour": 21,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/agentic-rl-lab/commit/829563af659f0fd56378771602576d62869f6d38"
+        }
+      ],
+      "active_days": 2,
+      "avg_commits_per_day": 1.5
     },
     "lizhuofan-curry": {
       "total_commits": 1,
@@ -1612,84 +1608,134 @@
       "active_days": 1,
       "avg_commits_per_day": 1.0
     },
-    "milkvembp": {
+    "Zeyi-Lin": {
       "total_commits": 1,
       "repos": [
-        "hugging-infra"
+        "agentic-rl-lab"
       ],
       "repo_commits": {
-        "hugging-infra": 1
+        "agentic-rl-lab": 1
       },
       "repo_count": 1,
       "daily_commits": {
-        "2026-12-15": 1
+        "2026-12-22": 1
       },
       "beijing_hourly_distribution": {
-        "8": 1
+        "9": 1
       },
       "night_owl_commits": 0,
       "night_owl_percentage": 0.0,
       "commit_messages": [
         {
-          "message": "Merge remote-tracking branch 'upstream/main' into add-open-practice-X01-llm-direct-decision",
-          "repo": "hugging-infra",
-          "date": "2026-12-15",
-          "time": "2026-12-15T08:41:17+00:00",
-          "beijing_hour": 8,
+          "message": "feat(experiments): 为各章节 ServiceClient 和 TrainingClient 添加 display_name 与 description (#86)",
+          "repo": "agentic-rl-lab",
+          "date": "2026-12-22",
+          "time": "2026-12-22T09:03:20+00:00",
+          "beijing_hour": 9,
           "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/hugging-infra/commit/e6f2ac5d096529df89d0db3bf9757654c183a395"
+          "url": "https://github.com/datawhalechina/agentic-rl-lab/commit/006711d29c9843edd7bd24989d0f0d0a479dcb38"
         }
       ],
       "active_days": 1,
       "avg_commits_per_day": 1.0
     },
-    "2951121599": {
-      "total_commits": 1,
+    "muxiaoxiong": {
+      "total_commits": 3,
       "repos": [
-        "ai-wiki"
+        "mini-workbuddy"
       ],
       "repo_commits": {
-        "ai-wiki": 1
+        "mini-workbuddy": 3
       },
       "repo_count": 1,
       "daily_commits": {
-        "2026-12-14": 1
+        "2026-12-16": 2,
+        "2026-12-15": 1
       },
       "beijing_hourly_distribution": {
-        "23": 1
+        "16": 1,
+        "15": 1,
+        "17": 1
       },
-      "night_owl_commits": 1,
-      "night_owl_percentage": 100.0,
+      "night_owl_commits": 0,
+      "night_owl_percentage": 0.0,
       "commit_messages": [
         {
-          "message": "docs: 每日时效更新 2026-12-14",
-          "repo": "ai-wiki",
-          "date": "2026-12-14",
-          "time": "2026-12-14T23:11:01+00:00",
-          "beijing_hour": 23,
-          "is_night_owl": true,
-          "url": "https://github.com/datawhalechina/ai-wiki/commit/f3396baa537a980661505009cffdf383b5ae9c6d"
+          "message": "Merge pull request #29 from jiangxiaoxin/main",
+          "repo": "mini-workbuddy",
+          "date": "2026-12-16",
+          "time": "2026-12-16T16:04:00+00:00",
+          "beijing_hour": 16,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/mini-workbuddy/commit/28c756637f2e853dc34c34eebf841e61899d82c3"
+        },
+        {
+          "message": "优化12-14章的描述",
+          "repo": "mini-workbuddy",
+          "date": "2026-12-16",
+          "time": "2026-12-16T15:48:36+00:00",
+          "beijing_hour": 15,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/mini-workbuddy/commit/f80cd4180605a1896442a773dbe796c807fa98ab"
+        },
+        {
+          "message": "优化第11章的表述",
+          "repo": "mini-workbuddy",
+          "date": "2026-12-15",
+          "time": "2026-12-15T17:20:35+00:00",
+          "beijing_hour": 17,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/mini-workbuddy/commit/71e83b27910d3f056eecf6ae418bde64ec93f17e"
+        }
+      ],
+      "active_days": 2,
+      "avg_commits_per_day": 1.5
+    },
+    "Bald0Wang": {
+      "total_commits": 1,
+      "repos": [
+        "jev-cookbook"
+      ],
+      "repo_commits": {
+        "jev-cookbook": 1
+      },
+      "repo_count": 1,
+      "daily_commits": {
+        "2026-12-17": 1
+      },
+      "beijing_hourly_distribution": {
+        "14": 1
+      },
+      "night_owl_commits": 0,
+      "night_owl_percentage": 0.0,
+      "commit_messages": [
+        {
+          "message": "前六章更新：分离默认在线版与 offline/ 离线模拟版并重建站点",
+          "repo": "jev-cookbook",
+          "date": "2026-12-17",
+          "time": "2026-12-17T14:56:32+00:00",
+          "beijing_hour": 14,
+          "is_night_owl": false,
+          "url": "https://github.com/datawhalechina/jev-cookbook/commit/46f8bad01711b47d7e767bddd1b9ca5c60c643c8"
         }
       ],
       "active_days": 1,
       "avg_commits_per_day": 1.0
     },
     "FuTseYi": {
-      "total_commits": 5,
+      "total_commits": 2,
       "repos": [
         "whale-baby"
       ],
       "repo_commits": {
-        "whale-baby": 5
+        "whale-baby": 2
       },
       "repo_count": 1,
       "daily_commits": {
-        "2026-12-19": 2,
-        "2026-12-14": 3
+        "2026-12-19": 2
       },
       "beijing_hourly_distribution": {
-        "12": 2,
-        "10": 3
+        "12": 2
       },
       "night_owl_commits": 0,
       "night_owl_percentage": 0.0,
@@ -1711,37 +1757,10 @@
           "beijing_hour": 12,
           "is_night_owl": false,
           "url": "https://github.com/datawhalechina/whale-baby/commit/0a6293c7a884ce7711e8b8708cfffa1d8a93f600"
-        },
-        {
-          "message": "docs: update development progress in README",
-          "repo": "whale-baby",
-          "date": "2026-12-14",
-          "time": "2026-12-14T10:22:34+00:00",
-          "beijing_hour": 10,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/whale-baby/commit/690bd292721197ee53430a07cb536d5595766099"
-        },
-        {
-          "message": "Merge pull request #5 from Bai-Xuecheng/main",
-          "repo": "whale-baby",
-          "date": "2026-12-14",
-          "time": "2026-12-14T10:17:34+00:00",
-          "beijing_hour": 10,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/whale-baby/commit/65f1830358d5451fa212ada0ded814471acc1de8"
-        },
-        {
-          "message": "fix(L02): 修正组队学习查询与报名入口指引并完善准入规则",
-          "repo": "whale-baby",
-          "date": "2026-12-14",
-          "time": "2026-12-14T10:17:17+00:00",
-          "beijing_hour": 10,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/whale-baby/commit/612fb4567a2e3e2be48efa28daf10394769e10b6"
         }
       ],
-      "active_days": 2,
-      "avg_commits_per_day": 2.5
+      "active_days": 1,
+      "avg_commits_per_day": 2.0
     },
     "Bai-Xuecheng": {
       "total_commits": 1,
@@ -1774,45 +1793,36 @@
       "active_days": 1,
       "avg_commits_per_day": 1.0
     },
-    "youyoulyz": {
-      "total_commits": 2,
+    "Sm1les": {
+      "total_commits": 1,
       "repos": [
-        "hello-mlsys"
+        "DOPMC"
       ],
       "repo_commits": {
-        "hello-mlsys": 2
+        "DOPMC": 1
       },
       "repo_count": 1,
       "daily_commits": {
-        "2026-12-14": 2
+        "2026-12-21": 1
       },
       "beijing_hourly_distribution": {
-        "21": 2
+        "21": 1
       },
       "night_owl_commits": 0,
       "night_owl_percentage": 0.0,
       "commit_messages": [
         {
-          "message": "Merge pull request #13 from youyoulyz/feat/ch9-capacity-cluster",
-          "repo": "hello-mlsys",
-          "date": "2026-12-14",
-          "time": "2026-12-14T21:29:22+00:00",
+          "message": "docs: migrate site to VitePress and update logo",
+          "repo": "DOPMC",
+          "date": "2026-12-21",
+          "time": "2026-12-21T21:49:40+00:00",
           "beijing_hour": 21,
           "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/hello-mlsys/commit/29064c928c59debf2f14d66e5e24bf6349a33aec"
-        },
-        {
-          "message": "feat(chapter9): teach edge validation, SLA capacity and frozen DAG cluster tuning",
-          "repo": "hello-mlsys",
-          "date": "2026-12-14",
-          "time": "2026-12-14T21:17:11+00:00",
-          "beijing_hour": 21,
-          "is_night_owl": false,
-          "url": "https://github.com/datawhalechina/hello-mlsys/commit/271958f14ced596f7e278237c6cc2c47ecc86bbc"
+          "url": "https://github.com/datawhalechina/DOPMC/commit/d8858aca84a8d79e3c0c5cb3d813e7bc57020905"
         }
       ],
       "active_days": 1,
-      "avg_commits_per_day": 2.0
+      "avg_commits_per_day": 1.0
     }
   }
 }
