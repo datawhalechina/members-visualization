@@ -94,9 +94,17 @@ const goToPage = (page) => {
   }
 }
 
-// 筛选条件变化时重置到第一页
+// 筛选条件变化时重置到第一页并同步 URL
 watch([searchQuery, selectedDomain, sortBy], () => {
   currentPage.value = 1
+  if (typeof window !== 'undefined') {
+    const url = new URL(window.location.href)
+    if (selectedDomain.value) url.searchParams.set('domain', selectedDomain.value)
+    else url.searchParams.delete('domain')
+    if (searchQuery.value.trim()) url.searchParams.set('q', searchQuery.value.trim())
+    else url.searchParams.delete('q')
+    window.history.replaceState(window.history.state, '', url)
+  }
 })
 
 // 加载成员数据
@@ -133,6 +141,18 @@ const loadMembers = async () => {
     })
 
     members.value = parsedMembers
+    if (typeof window !== 'undefined') {
+      const params = new URLSearchParams(window.location.search)
+      const qDomain = params.get('domain')
+      const qText = params.get('q')
+      if (qText) searchQuery.value = qText
+      if (qDomain) {
+        const exact = allDomains.value.find(d => d.toLowerCase() === qDomain.toLowerCase())
+        const fuzzy = allDomains.value.find(d => qDomain.includes(d) || d.includes(qDomain))
+        if (exact) selectedDomain.value = exact
+        else if (fuzzy) selectedDomain.value = fuzzy
+      }
+    }
     loading.value = false
   } catch (err) {
     console.error('加载成员数据失败:', err)

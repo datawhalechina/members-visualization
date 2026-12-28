@@ -26,6 +26,9 @@ export default defineConfig({
 
   // 构建配置
   vite: {
+    define: {
+      __DATA_VERSION__: JSON.stringify(Date.now().toString(36)),
+    },
     build: {
       chunkSizeWarningLimit: 2000,
     },
@@ -70,6 +73,7 @@ export default defineConfig({
       {
         text: "贡献者",
         items: [
+          { text: "贡献者生态全景", link: "/member-insights" },
           { text: "贡献者榜单", link: "/rankings" },
           { text: "阶段贡献者", link: "/quarterly" },
           { text: "贡献者列表", link: "/members" },
@@ -79,7 +83,8 @@ export default defineConfig({
       {
         text: "数据统计",
         items: [
-          { text: "OSS Insight 统计", link: "/stats" },
+          { text: "社区全景洞察", link: "/stats" },
+          { text: "社区项目名录", link: "/project-directory" },
           { text: "项目统计", link: "/projects" },
           { text: "成员与协作分析", link: "/organization" },
           { text: "项目徽章", link: "/repo-badge" },
@@ -105,6 +110,7 @@ export default defineConfig({
           text: "贡献者",
           items: [
             { text: "首页", link: "/" },
+            { text: "贡献者生态全景", link: "/member-insights" },
             { text: "贡献者榜单", link: "/rankings" },
             { text: "阶段贡献者", link: "/quarterly" },
             { text: "贡献者列表", link: "/members" },
@@ -114,7 +120,8 @@ export default defineConfig({
         {
           text: "数据统计",
           items: [
-            { text: "OSS Insight 统计", link: "/stats" },
+            { text: "社区全景洞察", link: "/stats" },
+            { text: "社区项目名录", link: "/project-directory" },
             { text: "项目统计", link: "/projects" },
             { text: "成员与协作分析", link: "/organization" },
             { text: "项目徽章", link: "/repo-badge" },

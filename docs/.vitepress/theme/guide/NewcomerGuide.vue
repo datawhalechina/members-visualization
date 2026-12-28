@@ -1,12 +1,35 @@
 <script setup>
 import { ref, computed, onMounted, onUnmounted, nextTick } from 'vue'
+import { withBase } from 'vitepress'
 import * as echarts from 'echarts'
 import { loadMembers } from '../utils/dataLoader.js'
+import { data as catalog } from '../projects/projectCatalog.data.mjs'
 
 const loading = ref(true)
 const error = ref(null)
 const members = ref([])
 const activeStep = ref(0)
+const matchTrack = ref('')
+const matchMode = ref('active_now')
+
+const matchedProjects = computed(() => {
+  let list = catalog.projects || []
+  if (matchTrack.value) list = list.filter(p => p.track === matchTrack.value)
+  list = list.filter(p => p.tags.includes(matchMode.value))
+  if (matchMode.value === 'active_now') {
+    return [...list].sort((a, b) => b.weeklyCommits - a.weeklyCommits || b.stars - a.stars).slice(0, 6)
+  }
+  if (matchMode.value === 'co_created') {
+    return [...list].sort((a, b) => b.contributorCount - a.contributorCount || b.stars - a.stars).slice(0, 6)
+  }
+  return [...list].sort((a, b) => b.stars - a.stars).slice(0, 6)
+})
+
+function matchReason(proj) {
+  if (matchMode.value === 'active_now') return `本周 ${proj.weeklyUsers} 人活跃提交 ${proj.weeklyCommits} 次 · PR 响应快`
+  if (matchMode.value === 'co_created') return `已有 ${proj.contributorCount} 人协同共创 · 共创均衡度 ${proj.coCreationIndex}%`
+  return `${proj.stars.toLocaleString('zh-CN')} Stars 高关注项目 · 巴士系数 ${proj.busFactor}，急需接力维护`
+}
 const isDark = ref(false)
 const pieRef = ref(null)
 let pieChart = null
@@ -129,9 +152,55 @@ onUnmounted(() => {
         <div class="welcome-icon">👋</div>
         <div class="welcome-text">
           <h3>欢迎加入 Datawhale 开源社区</h3>
-          <p>目前已有 <strong>{{ memberCount }}</strong> 位贡献者，点击下方步骤了解如何开始你的开源之旅</p>
+          <p>目前已有 <strong>{{ memberCount }}</strong> 位贡献者、<strong>{{ catalog.projects.length }}</strong> 个开源仓库，先用下方匹配器找到最适合切入的项目吧。</p>
         </div>
       </div>
+
+      <!-- 新增：交互式项目切入点与接力匹配器 -->
+      <section class="matcher-section" aria-label="开源切入点与项目匹配器">
+        <div class="matcher-head">
+          <div>
+            <h4>开源切入点与接力项目匹配器</h4>
+            <p>按你的技术兴趣与参与偏好，从实时仓库快照中筛选最适合上手或亟需接力的项目。</p>
+          </div>
+          <a class="matcher-all" :href="withBase('/project-directory')">查看全部 {{ catalog.projects.length }} 个项目名录 →</a>
+        </div>
+
+        <div class="matcher-controls">
+          <select v-model="matchTrack" class="matcher-select" aria-label="选择感兴趣的技术赛道">
+            <option value="">全部技术方向</option>
+            <option v-for="t in catalog.tracks" :key="t.name" :value="t.name">{{ t.name }} ({{ t.count }})</option>
+          </select>
+
+          <div class="matcher-modes" role="group" aria-label="参与模式偏好">
+            <button type="button" :class="{ active: matchMode === 'active_now' }" @click="matchMode = 'active_now'">
+              本周高频活跃（易融入）
+            </button>
+            <button type="button" :class="{ active: matchMode === 'co_created' }" @click="matchMode = 'co_created'">
+              多人众创友好（体系成熟）
+            </button>
+            <button type="button" :class="{ active: matchMode === 'needs_relay' }" @click="matchMode = 'needs_relay'">
+              高星接力招募（缺维护者）
+            </button>
+          </div>
+        </div>
+
+        <div v-if="matchedProjects.length" class="matcher-grid">
+          <div v-for="proj in matchedProjects" :key="proj.name" class="match-card">
+            <div class="mc-top">
+              <span class="mc-track">{{ proj.track }}</span>
+              <span class="mc-stars">★ {{ proj.stars.toLocaleString('zh-CN') }}</span>
+            </div>
+            <strong class="mc-title">{{ proj.name }}</strong>
+            <p class="mc-reason">{{ matchReason(proj) }}</p>
+            <div class="mc-actions">
+              <a :href="withBase(`/project-directory?repo=${encodeURIComponent(proj.name)}`)" class="mc-link primary">项目详情与领路人</a>
+              <a :href="`https://github.com/datawhalechina/${proj.name}/issues`" target="_blank" rel="noopener noreferrer" class="mc-link">GitHub Issues ↗</a>
+            </div>
+          </div>
+        </div>
+        <p v-else class="matcher-empty">当前筛选组合下暂无匹配仓库，试试切换“全部技术方向”或其他参与模式。</p>
+      </section>
 
       <!-- 时间线 -->
       <div class="timeline">
@@ -243,6 +312,138 @@ onUnmounted(() => {
 .welcome-text p { margin: 0; font-size: 14px; color: var(--vp-c-text-2); }
 .welcome-text strong { color: var(--vp-c-brand-1); }
 
+/* 项目匹配器 */
+.matcher-section {
+  margin-bottom: 34px;
+  padding: 20px;
+  border: 1px solid var(--vp-c-divider);
+  border-top: 2px solid var(--vp-c-text-1);
+  border-radius: 3px;
+  background: var(--vp-c-bg);
+}
+.matcher-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 12px;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+}
+.matcher-head h4 {
+  margin: 0;
+  font-family: var(--editorial-serif);
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--vp-c-text-1);
+}
+.matcher-head p {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: var(--vp-c-text-2);
+}
+.matcher-all {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--vp-c-brand-1);
+  white-space: nowrap;
+}
+.matcher-controls {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+.matcher-select {
+  padding: 7px 12px;
+  font-size: 13px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 3px;
+  background: var(--vp-c-bg-soft);
+  color: var(--vp-c-text-1);
+}
+.matcher-modes {
+  display: inline-flex;
+  flex-wrap: wrap;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 3px;
+  overflow: hidden;
+  background: var(--vp-c-bg-soft);
+}
+.matcher-modes button {
+  padding: 7px 12px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--vp-c-text-2);
+  border: 0;
+  border-right: 1px solid var(--vp-c-divider);
+  cursor: pointer;
+}
+.matcher-modes button:last-child { border-right: 0; }
+.matcher-modes button.active {
+  background: var(--editorial-blue);
+  color: #fff;
+}
+.matcher-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+.match-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 12px 14px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 3px;
+  background: var(--vp-c-bg-soft);
+}
+.mc-top {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  color: var(--vp-c-text-2);
+}
+.mc-track { font-weight: 700; color: var(--vp-c-brand-1); }
+.mc-stars { font-family: Georgia, serif; }
+.mc-title {
+  display: block;
+  margin: 6px 0 4px;
+  font-family: var(--editorial-serif);
+  font-size: 15px;
+  color: var(--vp-c-text-1);
+}
+.mc-reason {
+  margin: 0 0 10px !important;
+  font-size: 12px;
+  line-height: 1.5 !important;
+  color: var(--vp-c-text-2);
+}
+.mc-actions {
+  display: flex;
+  gap: 8px;
+}
+.mc-link {
+  flex: 1;
+  text-align: center;
+  padding: 5px 8px;
+  font-size: 11px;
+  font-weight: 600;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 2px;
+  background: var(--vp-c-bg);
+  color: var(--vp-c-text-1);
+  text-decoration: none !important;
+}
+.mc-link.primary {
+  border-color: var(--vp-c-brand-1);
+  color: var(--vp-c-brand-1);
+}
+.matcher-empty {
+  margin: 8px 0 0;
+  font-size: 13px;
+  color: var(--vp-c-text-3);
+}
+
 /* 时间线 */
 .timeline { padding-left: 8px; }
 .timeline-step { display: flex; gap: 20px; }
@@ -316,6 +517,7 @@ onUnmounted(() => {
 .contributor-stat { font-size: 12px; color: var(--vp-c-text-2); }
 
 @media (max-width: 768px) {
+  .matcher-grid { grid-template-columns: 1fr; }
   .welcome-card { flex-direction: column; text-align: center; }
   .timeline { padding-left: 0; }
   .timeline-step { gap: 12px; }

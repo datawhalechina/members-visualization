@@ -1,5 +1,6 @@
 <script setup>
 import { ref, computed, onMounted, onUnmounted, watch, nextTick } from 'vue'
+import { withBase } from 'vitepress'
 import * as echarts from 'echarts'
 import { getChartTheme } from '../utils/chartTheme'
 
@@ -10,6 +11,8 @@ const isDark = ref(false)
 const chartRef = ref(null)
 const minRepos = ref(3)
 const selectedDomain = ref('')
+const focusUser = ref('')
+const egoQuery = ref('')
 let chart = null
 let resizeHandler = null
 let themeObserver = null
@@ -25,17 +28,64 @@ const allDomains = computed(() => {
   return Array.from(domains).sort()
 })
 
+const egoSuggestions = computed(() => {
+  const q = egoQuery.value.trim().toLowerCase()
+  if (!q) return []
+  return members.value
+    .filter(m => m.id.toLowerCase().includes(q) || String(m.name || '').toLowerCase().includes(q))
+    .slice(0, 6)
+})
+
+function selectEgoUser(id) {
+  focusUser.value = id
+  egoQuery.value = ''
+  syncNetworkUrl()
+}
+
+function clearEgoUser() {
+  focusUser.value = ''
+  egoQuery.value = ''
+  syncNetworkUrl()
+}
+
+function syncNetworkUrl() {
+  if (typeof window === 'undefined') return
+  const url = new URL(window.location.href)
+  if (focusUser.value) url.searchParams.set('user', focusUser.value)
+  else url.searchParams.delete('user')
+  if (selectedDomain.value) url.searchParams.set('domain', selectedDomain.value)
+  else url.searchParams.delete('domain')
+  window.history.replaceState(window.history.state, '', url)
+}
+
 // 构建协作图数据
 const graphData = computed(() => {
-  // 1. 过滤成员
-  const filtered = members.value.filter(m => {
-    const repos = Array.isArray(m.repositories) ? m.repositories : []
-    if (repos.length < minRepos.value) return false
-    if (selectedDomain.value && Array.isArray(m.domain)) {
-      if (!m.domain.includes(selectedDomain.value)) return false
-    }
-    return true
-  })
+  const targetUser = focusUser.value
+    ? members.value.find(m => m.id.toLowerCase() === focusUser.value.toLowerCase())
+    : null
+
+  // 1. 过滤成员（若聚焦指定成员，则提取其 1 度协作圈不受 minRepos 限制）
+  let filtered
+  if (targetUser) {
+    const targetRepoSet = new Set(Array.isArray(targetUser.repositories) ? targetUser.repositories : [])
+    filtered = members.value.filter(m => {
+      if (m.id === targetUser.id) return true
+      const repos = Array.isArray(m.repositories) ? m.repositories : []
+      const sharesRepo = repos.some(r => targetRepoSet.has(r))
+      if (!sharesRepo) return false
+      if (selectedDomain.value && Array.isArray(m.domain) && !m.domain.includes(selectedDomain.value)) return false
+      return true
+    })
+  } else {
+    filtered = members.value.filter(m => {
+      const repos = Array.isArray(m.repositories) ? m.repositories : []
+      if (repos.length < minRepos.value) return false
+      if (selectedDomain.value && Array.isArray(m.domain)) {
+        if (!m.domain.includes(selectedDomain.value)) return false
+      }
+      return true
+    })
+  }
 
   // 2. 构建 repo -> members 倒排索引
   const repoToMembers = {}
@@ -77,16 +127,17 @@ const graphData = computed(() => {
     const repoCount = m.repositories.length
     const primaryDomain = m.primary_domain || ((Array.isArray(m.domain) && m.domain.length > 0) ? m.domain[0] : '其他')
     const degree = degreeMap[m.id] || 0
+    const isFocusCenter = targetUser && m.id === targetUser.id
     return {
       id: m.id,
       name: displayName,
-      symbolSize: Math.max(12, Math.min(55, Math.log2(repoCount + 1) * 12)),
+      symbolSize: isFocusCenter ? 46 : Math.max(12, Math.min(55, Math.log2(repoCount + 1) * 12)),
       category: primaryDomain,
       value: repoCount,
       degree,
       repositories: m.repositories,
       domains: m.domain || [],
-      label: { show: degree >= 3 }
+      label: { show: Boolean(targetUser) || degree >= 3 }
     }
   })
 
@@ -163,7 +214,8 @@ const createChartOption = () => {
     },
     series: [{
       type: 'graph',
-      layout: 'circular',
+      layout: focusUser.value ? 'force' : 'circular',
+      force: focusUser.value ? { repulsion: 260, edgeLength: [90, 200], gravity: 0.12 } : undefined,
       data: nodes,
       links: edges,
       categories: categories.map((c, i) => ({
@@ -215,6 +267,7 @@ const refreshChart = () => {
 }
 
 // 筛选变化时更新图表
+watch(selectedDomain, syncNetworkUrl)
 watch(graphData, () => {
   if (chart) {
     chart.setOption(createChartOption(), true)
@@ -265,6 +318,17 @@ onMounted(async () => {
       })
       return item
     })
+
+    const params = new URLSearchParams(window.location.search)
+    const urlUser = params.get('user')
+    const urlDomain = params.get('domain')
+    if (urlDomain && allDomains.value.includes(urlDomain)) {
+      selectedDomain.value = urlDomain
+    }
+    if (urlUser) {
+      const matched = members.value.find(m => m.id.toLowerCase() === urlUser.toLowerCase())
+      if (matched) focusUser.value = matched.id
+    }
 
     loading.value = false
     await nextTick()
@@ -320,6 +384,37 @@ onUnmounted(() => {
             <option value="">全部</option>
             <option v-for="d in allDomains" :key="d" :value="d">{{ d }}</option>
           </select>
+        </div>
+        <div class="filter-item ego-search-item">
+          <label class="filter-label">定位成员 1 度协作圈</label>
+          <div class="ego-box">
+            <input
+              v-model="egoQuery"
+              type="text"
+              class="domain-select"
+              placeholder="输入姓名或 GitHub ID 聚焦…"
+            />
+            <div v-if="egoSuggestions.length" class="ego-dropdown">
+              <button
+                v-for="cand in egoSuggestions"
+                :key="cand.id"
+                type="button"
+                @click="selectEgoUser(cand.id)"
+              >
+                <strong>{{ cand.name || cand.id }}</strong>
+                <span>@{{ cand.id }} ({{ cand.repositories.length }} 仓)</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div v-if="focusUser" class="ego-banner">
+        <span>当前聚焦 <strong>@{{ focusUser }}</strong> 的 1 度协作子网（共 {{ Math.max(0, graphData.nodes.length - 1) }} 位直接共创伙伴）</span>
+        <div class="ego-banner-actions">
+          <a :href="withBase(`/member-insights?user=${encodeURIComponent(focusUser)}`)">五维能力雷达 ↗</a>
+          <a :href="withBase(`/report?user=${encodeURIComponent(focusUser)}`)">个人开源报告 ↗</a>
+          <button type="button" @click="clearEgoUser">返回全网视图</button>
         </div>
       </div>
 
@@ -436,6 +531,54 @@ onUnmounted(() => {
 .domain-select:focus {
   outline: none;
   border-color: var(--vp-c-brand-1);
+}
+
+.ego-box { position: relative; }
+.ego-dropdown {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  z-index: 25;
+  background: var(--vp-c-bg-elv);
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 3px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+.ego-dropdown button {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  padding: 8px 12px;
+  font-size: 12px;
+  cursor: pointer;
+}
+.ego-dropdown button:hover { background: var(--vp-c-brand-soft); }
+.ego-dropdown span { color: var(--vp-c-text-2); }
+
+.ego-banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 10px 16px;
+  margin-bottom: 16px;
+  background: var(--vp-c-bg-soft);
+  border: 1px solid var(--vp-c-divider);
+  border-left: 3px solid var(--editorial-blue);
+  border-radius: 3px;
+  font-size: 13px;
+}
+.ego-banner-actions { display: flex; align-items: center; gap: 12px; }
+.ego-banner-actions a { font-size: 12px; font-weight: 600; color: var(--vp-c-brand-1); }
+.ego-banner-actions button {
+  padding: 4px 10px;
+  font-size: 12px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 3px;
+  background: var(--vp-c-bg);
+  cursor: pointer;
 }
 
 .chart-container {

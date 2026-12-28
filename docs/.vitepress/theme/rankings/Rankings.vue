@@ -342,6 +342,14 @@ const loadData = async () => {
     const orgMembersJSONPath = withBase('/data/datawhale_member.json')
     organizationMembers.value = await loadJSONOrganizationMembers(orgMembersJSONPath)
 
+    if (typeof window !== 'undefined') {
+      const qDomain = new URLSearchParams(window.location.search).get('domain')
+      if (qDomain) {
+        const exact = allDomains.value.find(d => d.toLowerCase() === qDomain.toLowerCase())
+        if (exact) selectedDomain.value = exact
+      }
+    }
+
   } catch (err) {
     error.value = err.message
     console.error('加载数据失败:', err)
@@ -351,12 +359,18 @@ const loadData = async () => {
 }
 
 const applyFilters = () => {
-  // 筛选逻辑已通过计算属性实现
+  if (typeof window !== 'undefined') {
+    const url = new URL(window.location.href)
+    if (selectedDomain.value) url.searchParams.set('domain', selectedDomain.value)
+    else url.searchParams.delete('domain')
+    window.history.replaceState(window.history.state, '', url)
+  }
 }
 
 const clearFilters = () => {
   selectedDomain.value = ''
   showOnlyOrgMembers.value = false
+  applyFilters()
 }
 
 // 生命周期

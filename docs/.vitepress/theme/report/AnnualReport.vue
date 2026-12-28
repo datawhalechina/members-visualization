@@ -1,8 +1,10 @@
 <script setup>
 import { ref, computed, nextTick, onMounted } from 'vue'
+import { withBase } from 'vitepress'
 import { domToPng } from 'modern-screenshot'
 import { loadMembers, loadCommitsWeekly } from '../utils/dataLoader.js'
 import { computeMemberBadges, TIER_COLORS } from '../utils/badges.js'
+import { data as panorama } from '../stats/memberPanorama.data.mjs'
 
 const loading = ref(true)
 const error = ref(null)
@@ -16,6 +18,34 @@ const selectedMember = ref(null)
 const cardRef = ref(null)
 const copyStatus = ref('')
 const linkStatus = ref('')
+const mdStatus = ref('')
+
+const panoramaProfile = computed(() => {
+  if (!selectedMember.value) return null
+  return panorama.members.find(x => x.id.toLowerCase() === selectedMember.value.id.toLowerCase()) || null
+})
+
+const profileMarkdown = computed(() => {
+  if (!report.value) return ''
+  const m = report.value.member
+  const p = panoramaProfile.value
+  const origin = typeof window !== 'undefined' ? window.location.origin : 'https://mv.datawhale.cc'
+  const base = (import.meta.env.BASE_URL || '/').replace(/\/+$/, '')
+  const reportUrl = `${origin}${base}/report?user=${encodeURIComponent(m.id)}`
+  const roleText = p ? ` · ${p.archetype}（综合指数 ${p.influenceScore}）` : ''
+  return `[![Datawhale Contributor @${m.id}](https://img.shields.io/badge/Datawhale-%40${encodeURIComponent(m.id)}%20%C2%B7%20${m.org_total_contributions || 0}%20Contributions-2765bd?style=flat-square)](${reportUrl})\n<!-- Datawhale 开源足迹：参与 ${m.org_repos_count || 0} 个仓库${roleText} -->`
+})
+
+async function copyProfileMarkdown() {
+  if (!profileMarkdown.value) return
+  try {
+    await navigator.clipboard.writeText(profileMarkdown.value)
+    mdStatus.value = '已复制 Markdown'
+  } catch {
+    mdStatus.value = '请手动复制下方代码'
+  }
+  setTimeout(() => { mdStatus.value = '' }, 2500)
+}
 const examples = computed(() => [...members.value]
   .sort((a, b) => (Number(b.org_total_contributions) || 0) - (Number(a.org_total_contributions) || 0))
   .slice(0, 3))
@@ -271,6 +301,7 @@ onMounted(async () => {
           <button class="search-btn" :disabled="!searchQuery.trim()" @click="findMember">生成报告</button>
           <button class="search-btn secondary" :disabled="!report || copyStatus === '生成中...'" @click="copyAsPng" title="复制为高清 PNG 图片">{{ copyStatus || '📷 复制图片' }}</button>
           <button v-if="report" class="search-btn secondary" @click="copyReportLink">{{ linkStatus || '复制报告链接' }}</button>
+          <button v-if="report" class="search-btn secondary" @click="copyProfileMarkdown" title="复制可粘贴到 GitHub 个人主页 README 的徽章">{{ mdStatus || 'GitHub 主页徽章' }}</button>
         </div>
         <p class="search-hint">基于社区已收录成员生成报告，可复制图片或通过链接分享。</p>
         <div v-if="!report && !searchSubmitted" class="report-examples">
@@ -347,6 +378,31 @@ onMounted(async () => {
                   target="_blank" class="repo-tag"
                 >{{ r }}</a>
               </div>
+            </div>
+
+            <!-- 新增：2025-2026 阶段成长轨迹与社区角色画像 -->
+            <div v-if="panoramaProfile" class="section stage-section">
+              <div class="stage-head">
+                <h3 class="section-title">📈 阶段有效贡献轨迹 & 社区角色</h3>
+                <a class="stage-radar-link" :href="withBase(`/member-insights?user=${encodeURIComponent(report.member.id)}`)">
+                  {{ panoramaProfile.archetype }} · 查看多维画像 ↗
+                </a>
+              </div>
+              <div class="stage-bars">
+                <div v-for="(lbl, idx) in panorama.periodLabels" :key="lbl" class="sb-col">
+                  <span class="sb-num">{{ panoramaProfile.periodHistory[idx] || 0 }}</span>
+                  <div class="sb-track">
+                    <div
+                      class="sb-fill"
+                      :style="{ height: `${panoramaProfile.periodHistory[idx] ? Math.min(100, Math.max(18, Math.log2(panoramaProfile.periodHistory[idx] + 1) * 16)) : 0}%` }"
+                    ></div>
+                  </div>
+                  <span class="sb-lbl">{{ lbl }}</span>
+                </div>
+              </div>
+              <p class="stage-caption">
+                活跃于 {{ panoramaProfile.activePeriods }}/6 个统计阶段，累计有效提交 {{ panoramaProfile.validCommits }} 次，在协作网络中与 {{ panoramaProfile.collaborators }} 位伙伴共同建设仓库。
+              </p>
             </div>
 
             <!-- 徽章 -->
@@ -515,6 +571,78 @@ onMounted(async () => {
 .report-footer {
   display: flex; justify-content: space-between; font-size: 12px; color: var(--vp-c-text-3);
   padding-top: 16px; border-top: 1px solid var(--vp-c-border);
+}
+
+.stage-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+.stage-head .section-title { margin: 0; }
+.stage-radar-link {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--vp-c-brand-1);
+  text-decoration: none;
+}
+.stage-bars {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 8px;
+  padding: 12px;
+  background: var(--vp-c-bg-soft);
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 3px;
+  text-align: center;
+}
+.sb-col { display: flex; flex-direction: column; align-items: center; }
+.sb-num { font-family: Georgia, serif; font-size: 11px; color: var(--vp-c-text-1); }
+.sb-track {
+  width: 18px;
+  height: 36px;
+  margin: 4px 0;
+  background: var(--vp-c-bg);
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 2px;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+}
+.sb-fill { width: 100%; background: var(--editorial-blue); }
+.sb-lbl { font-size: 10px; color: var(--vp-c-text-3); }
+.stage-caption { margin: 8px 0 0; font-size: 12px; color: var(--vp-c-text-2); }
+
+.md-share-card {
+  max-width: 680px;
+  width: 100%;
+  margin-top: 18px;
+  padding: 16px 18px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 3px;
+  background: var(--vp-c-bg-soft);
+}
+.md-share-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+.md-share-head strong { display: block; font-size: 14px; color: var(--vp-c-text-1); }
+.md-share-head span { display: block; font-size: 12px; color: var(--vp-c-text-2); }
+.md-code {
+  margin: 0;
+  padding: 10px 12px;
+  font-size: 11px;
+  line-height: 1.5;
+  background: var(--vp-c-bg);
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 2px;
+  overflow-x: auto;
 }
 
 @media print {

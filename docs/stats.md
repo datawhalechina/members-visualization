@@ -1,28 +1,16 @@
-# OSS Insight 统计
+---
+layout: doc
+aside: false
+title: 社区全景洞察
+description: 从项目关注度、研究方向到日常开发节律，观察 Datawhale 开源社区的共同成长
+---
 
 <script setup>
-import OrgStatsCards from './.vitepress/theme/stats/OrgStatsCards.vue'
-import { ref } from 'vue'
-
-const selectedPeriod = ref('past_90_days')
+import CommunityPulseLab from './.vitepress/theme/stats/CommunityPulseLab.vue'
 </script>
 
-以下数据来自 [OSS Insight](https://next.ossinsight.io/analyze/datawhalechina)，展示 Datawhale 组织的各项统计指标。点击卡片可跳转查看详细分析。
+# 社区全景洞察
 
-<OrgStatsCards v-model:period="selectedPeriod" :selector-only="true" />
+从项目关注度、技术方向分布到日常协作节律，回看 Datawhale 社区伙伴与开源项目如何一步步共同成长。
 
-## ⭐ 受欢迎程度
-
-<OrgStatsCards :period="selectedPeriod" :show-period-selector="false" group="popularity" />
-
-## 👥 参与者分析
-
-<OrgStatsCards :period="selectedPeriod" :show-period-selector="false" group="participants" />
-
-## 🤝 参与度分析
-
-<OrgStatsCards :period="selectedPeriod" :show-period-selector="false" group="engagement" />
-
-## 📈 生产力分析
-
-<OrgStatsCards :period="selectedPeriod" :show-period-selector="false" group="productivity" />
+<CommunityPulseLab />

@@ -7,13 +7,18 @@ function getBasePath() {
   return (import.meta.env.BASE_URL || '/').replace(/\/+$/, '')
 }
 
+function withVersion(url) {
+  const v = typeof __DATA_VERSION__ !== 'undefined' ? __DATA_VERSION__ : ''
+  return v ? `${url}?v=${v}` : url
+}
+
 /**
  * 加载并解析 members.json
  * 自动处理：trim、去引号、分号分割 domain/repositories
  */
 export async function loadMembers() {
   const basePath = getBasePath()
-  const jsonPath = `${basePath}/data/members.json`
+  const jsonPath = withVersion(`${basePath}/data/members.json`)
   const res = await fetch(jsonPath)
   if (!res.ok) throw new Error(`HTTP error! status: ${res.status}`)
   const raw = await res.json()
@@ -39,7 +44,7 @@ export async function loadMembers() {
  */
 export async function loadCommitsWeekly() {
   const basePath = getBasePath()
-  const jsonPath = `${basePath}/data/commits_weekly.json`
+  const jsonPath = withVersion(`${basePath}/data/commits_weekly.json`)
   const res = await fetch(jsonPath)
   if (!res.ok) throw new Error(`HTTP error! status: ${res.status}`)
   return res.json()

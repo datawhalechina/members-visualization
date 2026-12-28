@@ -3,7 +3,8 @@ let pending
 export function loadProjectStats() {
   if (!pending) {
     const base = (import.meta.env.BASE_URL || '/').replace(/\/+$/, '')
-    pending = fetch(`${base}/data/datawhalechina/organization_datasource.json`)
+    const ver = typeof __DATA_VERSION__ !== 'undefined' ? `?v=${__DATA_VERSION__}` : ''
+    pending = fetch(`${base}/data/datawhalechina/organization_datasource.json${ver}`)
       .then(response => {
         if (!response.ok) throw new Error(`数据请求失败（${response.status}）`)
         return response.json()

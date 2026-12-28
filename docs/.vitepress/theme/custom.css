@@ -32,8 +32,8 @@
   --vp-nav-bg-color: #f6f3eb;
   --vp-sidebar-bg-color: #efede5;
   --vp-local-search-bg: #f6f3eb;
-  --vp-layout-max-width: 1440px;
-  --vp-sidebar-width: 280px;
+  --vp-layout-max-width: 1740px;
+  --vp-sidebar-width: 224px;
   --vp-nav-height: 76px;
   --vp-nav-logo-height: 38px;
   --vp-button-brand-bg: #2765bd;
@@ -76,8 +76,9 @@ body { font-family: var(--vp-font-family-base); -webkit-font-smoothing: antialia
 .VPNavBarSearch .DocSearch-Button-Key { border: 0; background: transparent; box-shadow: none; }
 .VPNavBarTitle .logo { margin-right: 12px; }
 .VPNavBar .divider-line { background: transparent; }
-.VPSidebar { border-right: 1px solid var(--vp-c-divider); }
-.VPSidebarItem.level-0 > .item > .text { font-family: var(--editorial-serif); font-size: 16px; font-weight: 800; }
+.VPSidebar { border-right: 1px solid var(--vp-c-divider); padding-left: 16px !important; padding-right: 14px !important; }
+.VPSidebarItem.level-0 > .item > .text { font-family: var(--editorial-serif); font-size: 15px; font-weight: 800; }
+.VPSidebarItem.level-1 > .item > .link > .text { font-size: 13px; }
 .VPSidebarItem .link:hover .text { color: var(--vp-c-brand-1); }
 .VPLocalNav { background: var(--vp-c-bg-alt); border-bottom-color: var(--vp-c-divider); }
 .VPFooter { border-top: 0 !important; padding: 12px 24px 24px !important; background: var(--vp-c-bg); }
@@ -98,7 +99,11 @@ body { font-family: var(--vp-font-family-base); -webkit-font-smoothing: antialia
 .vp-doc th { background: var(--vp-c-bg-soft); }
 .vp-doc tr:nth-child(2n) { background: transparent; }
 .vp-doc .custom-block { border-radius: 3px; }
-.VPDoc .content-container { max-width: 1100px !important; }
+.VPDoc .content-container { max-width: 1240px !important; }
+.VPDoc.has-sidebar { padding-left: 28px !important; padding-right: 28px !important; }
+.VPDoc.has-sidebar:not(.has-aside) .container { max-width: 1440px !important; }
+.VPDoc.has-sidebar:not(.has-aside) .content { max-width: 1340px !important; padding: 0 12px !important; }
+.VPDoc.has-sidebar:not(.has-aside) .content-container { max-width: 1300px !important; }
 .VPContent .VPDoc { padding-top: 28px; }
 .VPDoc:not(.has-sidebar) .container { max-width: 1328px; }
 .VPDoc:not(.has-sidebar) .content { max-width: 1200px; }
@@ -139,6 +144,27 @@ body { font-family: var(--vp-font-family-base); -webkit-font-smoothing: antialia
 
 button:focus-visible, a:focus-visible, summary:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--vp-c-brand-1); outline-offset: 4px; }
 .vp-doc details > summary { cursor: pointer; }
+@media (min-width: 1440px) {
+  .VPSidebar {
+    width: var(--vp-sidebar-width) !important;
+    padding-left: 18px !important;
+  }
+  .VPContent.has-sidebar {
+    padding-left: var(--vp-sidebar-width) !important;
+    padding-right: 0 !important;
+  }
+  .VPNavBar.has-sidebar > .wrapper > .container > .title {
+    width: var(--vp-sidebar-width) !important;
+    padding-left: 16px !important;
+    padding-right: 10px !important;
+  }
+  .VPNavBar.has-sidebar .VPNavBarTitle .title {
+    font-size: 18px;
+  }
+  .VPNavBar.has-sidebar > .wrapper > .container > .content {
+    padding-left: var(--vp-sidebar-width) !important;
+  }
+}
 @media (min-width: 960px) {
   .VPNavBar.has-sidebar > .wrapper > .container > .title { padding-right: 24px; }
   .Layout .VPSidebar {
